@@ -1,0 +1,17 @@
+From: Owen Fischer <owen.fischer@hollisterfab.com>
+To: quotes@example-distributor.com
+Subject: RFQ HOL-2730 - Hollister Fabrication
+
+Hi team,
+Please quote the following:
+Terms: Net 30. Ship to: 4100 Harbor Blvd, Suite 200.
+
+1) 25 pc  bolt hex 3/4-10 x 3
+2. 24 pcs  HOL-80091 BV 1 1/2" S/W
+- SHCS, 304 stainless, .3125in-18 x 3 (SC-0518-48-S4), 40 EA
+
+Our previous order of 40 each arrived damaged, please pack better.
+
+Thanks,
+Owen Fischer
+Hollister Fabrication

@@ -1,0 +1,16 @@
+From: Luis Chen <luis.chen@alpinefoodeq.com>
+To: quotes@example-distributor.com
+Subject: RFQ ALP-2658 - Alpine Food Equipment
+
+Hi team,
+Requesting pricing and availability on:
+
+* KTE/200/B - 1000 EA
+* CAP-12-BR .75 brass cap NPT, qty 24
+3. DFS-CAP-16-CS - 1 end cap FNPT - qty 75
+
+Terms: Net 30. Ship to: 4100 Harbor Blvd, Suite 200.
+
+Thanks,
+Luis Chen
+Alpine Food Equipment

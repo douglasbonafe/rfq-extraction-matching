@@ -1,0 +1,52 @@
+[
+  {
+    "code": "HOL",
+    "name": "Hollister Fabrication",
+    "domain": "hollisterfab.com"
+  },
+  {
+    "code": "BRW",
+    "name": "Brightwater Process Systems",
+    "domain": "brightwaterps.com"
+  },
+  {
+    "code": "MRC",
+    "name": "Marston Rail Components",
+    "domain": "marstonrail.com"
+  },
+  {
+    "code": "GLD",
+    "name": "Goldline Mechanical",
+    "domain": "goldlinemech.com"
+  },
+  {
+    "code": "TRV",
+    "name": "Trevino Pump & Valve",
+    "domain": "trevinopv.com"
+  },
+  {
+    "code": "ALP",
+    "name": "Alpine Food Equipment",
+    "domain": "alpinefoodeq.com"
+  },
+  {
+    "code": "NWS",
+    "name": "Northway Shipyards",
+    "domain": "northwayship.com"
+  },
+  {
+    "code": "CED",
+    "name": "Cedar Ridge Power",
+    "domain": "cedarridgepwr.com"
+  },
+  {
+    "code": "KIN",
+    "name": "Kingsley HVAC Contractors",
+    "domain": "kingsleyhvac.com"
+  },
+  {
+    "code": "PRT",
+    "name": "Portside Chemical",
+    "domain": "portsidechem.com"
+  }
+]

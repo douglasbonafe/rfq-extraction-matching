@@ -1,0 +1,23 @@
+From: Owen Chen <owen.chen@cedarridgepwr.com>
+To: quotes@example-distributor.com
+Subject: RFQ CED-2650 - Cedar Ridge Power
+
+Hi,
+Requesting pricing and availability on:
+
+Line	Qty	UOM	Part #	Description
+1	2	EA	KCA050S	
+2	150	EA	DFS-CV20-BR-NPT	brass swing check, 1 1/4" threaded
+3	10	EA	hb-1210-48-zp	BOLT HEX, ZINC, 0.75IN-10 X 3"
+4	4	EA		HEX HEAD BOLT, 304 SS, 0.62"-11 X 1
+5	12	EA	DFSTEE20CS	tee 1-1/4in NPT caron steel
+6	150	EA		M12 x 1.5 x 50mm metric hex bolt class 8.8
+7	5	EA	FW-06-G8	0.38" washer flat grade 8
+8	6	EA	KCP/100/S	full coupling 1" NPT S/S 316
+9	10	EA		C/S TEE, 0.50" threaded
+
+Reference our PO 45512 from last quarter for pricing.
+
+Thanks,
+Owen Chen
+Cedar Ridge Power

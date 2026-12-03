@@ -1,0 +1,20 @@
+From: Sara Ortiz <sara.ortiz@northwayship.com>
+To: quotes@example-distributor.com
+Subject: RFQ NWS-2640 - Northway Shipyards
+
+Good morning,
+Please quote the following:
+
+Line	Qty	UOM	Part #	Description
+1	50	EA	SC042048ZP	1/4-20 X 3.00 SOCKET CAP SCREW ZINC
+2	24	EA	NWS-76019	HHCS,, 3/8in-16 x 1-1/4"
+3	40	EA	NWS-36881	close hex nipple 1-1/2in
+4	75	EA	SHC.750/10X1.50/ZN	SHCS, zinc plated steel, 3/4-10 x 1-1/2
+5	6	EA		Pyramid GV 1/4" socket weld brass
+6	150	EA	NWS-18655	1/2-13 x 1 1/4 hex bolt
+
+Need by 12/18 if possible.
+
+Thanks,
+Sara Ortiz
+Northway Shipyards

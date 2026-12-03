@@ -1,0 +1,20 @@
+From: Aisha Patel <aisha.patel@trevinopv.com>
+To: quotes@example-distributor.com
+Subject: RFQ TRV-2661 - Trevino Pump & Valve
+
+Hi team,
+Requesting pricing and availability on:
+Certs (MTRs) required on all stainless items.
+
+Line | Qty | UOM | Part # | Description
+1 | 20 | EA |  | 0.25-20 x 2" hex head bolt 316SS, Acme Fastening
+2 | 25 | EA | NRL HXB.312-18X2.50-G8 | HHCS,, 5/16"-18 x 2-1/2in
+3 | 40 | EA |  | 3/4"-13 x 1-1/2in bolt hex GR8
+4 | 20 | EA | TRV-70453 | brass tee, 1/2" NPT
+5 | 1000 | EA |  | washer flat 3/8 18-8 stainless
+
+Delivery required within 2 weeks of PO.
+
+Thanks,
+Aisha Patel
+Trevino Pump & Valve

@@ -1,0 +1,17 @@
+From: Tom Brooks <tom.brooks@alpinefoodeq.com>
+To: quotes@example-distributor.com
+Subject: RFQ ALP-2724 - Alpine Food Equipment
+
+Hi,
+Can you quote the items below?
+
+Line | Qty | UOM | Part # | Description
+1 | 4 | EA | DFSCV32CSSW | CHK valve 2 socket weld carbon steel
+2 | 4 | EA |  | .25 x 3/4" UNF socket head cap screw grade 8
+3 | 75 | EA | PV-CV-125-BR-SW | 
+
+Phone: 555-0142 ext 31
+
+Thanks,
+Tom Brooks
+Alpine Food Equipment

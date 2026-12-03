@@ -1,0 +1,17 @@
+From: Owen Vasquez <owen.vasquez@alpinefoodeq.com>
+To: quotes@example-distributor.com
+Subject: RFQ ALP-2721 - Alpine Food Equipment
+
+Hi team,
+Requesting pricing and availability on:
+
+Line | Qty | UOM | Part # | Description
+1 | 12 | EA | ACM HB-0518-48-G8 | HHCS 0.31"-18 x 3in grade 8 steel
+2 | 2 | EA |  | M10 x 1.5 x 40mm metric hex bolt class 8.8
+3 | 150 | EA |  | 1" PVC sch 80 tee socket
+
+Last month we bought 500 pcs from another vendor at a better price.
+
+Thanks,
+Owen Vasquez
+Alpine Food Equipment

@@ -1,0 +1,3441 @@
+[
+  {
+    "doc_id": "rfq_093",
+    "customer": "GLD",
+    "line": 9,
+    "qty": 150,
+    "uom": "EA",
+    "source_snippet": "1 | 150 | EA |  | close hex nipple, 1 1/2 NPT",
+    "extracted_text": "close hex nipple, 1 1/2 NPT",
+    "suggested": "SKU-10058",
+    "confidence": 0.4089,
+    "reason": "via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10058",
+        "mfr_pn": "KNP-150-S",
+        "description": "HEX NIPPLE 1-1/2 NPT SS316",
+        "score": 0.7434,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10102",
+        "mfr_pn": "KNP-150-B",
+        "description": "HEX NIPPLE 1-1/2 NPT BRASS",
+        "score": 0.7434,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10144",
+        "mfr_pn": "DFS-NIP-24-CS",
+        "description": "HEX NIPPLE 1-1/2 NPT CARBON STEEL",
+        "score": 0.7423,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_093",
+    "customer": "GLD",
+    "line": 11,
+    "qty": 12,
+    "uom": "EA",
+    "source_snippet": "3 | 12 | EA | GLD-41785 | cplg 1/2 in NPT",
+    "extracted_text": "GLD-41785 cplg 1/2 in NPT",
+    "suggested": "SKU-10287",
+    "confidence": 0.4119,
+    "reason": "via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10287",
+        "mfr_pn": "KCP-050-C",
+        "description": "COUPLING 1/2 NPT CARBON STEEL",
+        "score": 0.7445,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10412",
+        "mfr_pn": "KCP-050-S",
+        "description": "COUPLING 1/2 NPT SS316",
+        "score": 0.7427,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10116",
+        "mfr_pn": "DFS-CPL-08-BR",
+        "description": "COUPLING 1/2 NPT BRASS",
+        "score": 0.7401,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_084",
+    "customer": "BRW",
+    "line": 7,
+    "qty": 500,
+    "uom": "EA",
+    "source_snippet": "Last month we bought 500 pcs from another vendor at a better price.",
+    "extracted_text": "Last month we bought from another vendor at a better price",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_084",
+    "customer": "BRW",
+    "line": 13,
+    "qty": 40,
+    "uom": "EA",
+    "source_snippet": "C/S CHK valve, 1-1/2in NPT, 40 each",
+    "extracted_text": "C/S CHK valve, 1-1/2in NPT",
+    "suggested": "NO_MATCH",
+    "confidence": 0.611,
+    "reason": "best candidate score 0.39 below no-match bar",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10386",
+        "mfr_pn": "PV-CV-150-CS-SW",
+        "description": "SWING CHECK VALVE 1-1/2 SOCKET WELD CARBON STEEL",
+        "score": 0.389,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10317",
+        "mfr_pn": "PV-CV-150-S6-NPT",
+        "description": "SWING CHECK VALVE 1-1/2 NPT SS316",
+        "score": 0.3885,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10082",
+        "mfr_pn": "DFS-CV24-BR-NPT",
+        "description": "SWING CHECK VALVE 1-1/2 NPT BRASS",
+        "score": 0.3855,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_084",
+    "customer": "BRW",
+    "line": 18,
+    "qty": 500,
+    "uom": "EA",
+    "source_snippet": "Last month we bought 500 pcs from another vendor at a better price.",
+    "extracted_text": "Last month we bought from another vendor at a better price",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_120",
+    "customer": "ALP",
+    "line": 9,
+    "qty": 500,
+    "uom": "EA",
+    "source_snippet": "Last month we bought 500 pcs from another vendor at a better price.",
+    "extracted_text": "Last month we bought from another vendor at a better price",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_011",
+    "customer": "HOL",
+    "line": 10,
+    "qty": 40,
+    "uom": "EA",
+    "source_snippet": "Our previous order of 40 each arrived damaged, please pack better.",
+    "extracted_text": "Our previous order of arrived damaged, please pack better",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_136",
+    "customer": "GLD",
+    "line": 12,
+    "qty": 5,
+    "uom": "EA",
+    "source_snippet": "4 | 5 | EA |  | socket head cap screw 5/16 x 3/4\" UNF ZP",
+    "extracted_text": "socket head cap screw 5/16 x 3/4\" UNF ZP",
+    "suggested": "NO_MATCH",
+    "confidence": 0.6794,
+    "reason": "best candidate score 0.32 below no-match bar",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10126",
+        "mfr_pn": "SC-0518-24-ZP",
+        "description": "SOCKET HD CAP SCREW 5/16-18 X 1-1/2 STEEL ZINC PLATED",
+        "score": 0.3206,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10438",
+        "mfr_pn": "SC-0518-16-ZP",
+        "description": "SOCKET HD CAP SCREW 5/16-18 X 1 STEEL ZINC PLATED",
+        "score": 0.3191,
+        "via": [
+          "attr_filter"
+        ]
+      },
+      {
+        "sku": "SKU-10257",
+        "mfr_pn": "SHC.312-18X1.25-ZN",
+        "description": "SOCKET HD CAP SCREW 5/16-18 X 1-1/4 STEEL ZINC PLATED",
+        "score": 0.3187,
+        "via": [
+          "attr_filter"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_141",
+    "customer": "HOL",
+    "line": 7,
+    "qty": 40,
+    "uom": "EA",
+    "source_snippet": "Our previous order of 40 each arrived damaged, please pack better.",
+    "extracted_text": "Our previous order of arrived damaged, please pack better",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_141",
+    "customer": "HOL",
+    "line": 14,
+    "qty": 40,
+    "uom": "EA",
+    "source_snippet": "Our previous order of 40 each arrived damaged, please pack better.",
+    "extracted_text": "Our previous order of arrived damaged, please pack better",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_149",
+    "customer": "MRC",
+    "line": 8,
+    "qty": 250,
+    "uom": "EA",
+    "source_snippet": "* 1/2 brass gate vlv S/W - qty 250",
+    "extracted_text": "1/2 brass gate vlv S/W",
+    "suggested": "NO_MATCH",
+    "confidence": 0.6114,
+    "reason": "best candidate score 0.39 below no-match bar",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10450",
+        "mfr_pn": "DFS-GV08-BR-NPT",
+        "description": "GATE VALVE 1/2 NPT BRASS",
+        "score": 0.3886,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10258",
+        "mfr_pn": "PV-GV-050-CS-SW",
+        "description": "GATE VALVE 1/2 SOCKET WELD CARBON STEEL",
+        "score": 0.3873,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10316",
+        "mfr_pn": "PV-GV-050-S6-SW",
+        "description": "GATE VALVE 1/2 SOCKET WELD SS316",
+        "score": 0.3841,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_149",
+    "customer": "MRC",
+    "line": 11,
+    "qty": 250,
+    "uom": "EA",
+    "source_snippet": "- HEX CAP SCREW,, 3/8IN-16 X 2 - 250 each",
+    "extracted_text": "HEX CAP SCREW,, 3/8IN-16 X 2",
+    "suggested": "SKU-10380",
+    "confidence": 0.433,
+    "reason": "via attr_filter+bm25; attrs agree: type,size,thread,length; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10380",
+        "mfr_pn": "HXB.375-16X2.00-ZN",
+        "description": "HEX BOLT 3/8-16 X 2 STEEL ZINC PLATED",
+        "score": 0.7862,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10158",
+        "mfr_pn": "HXB.375-16X2.00-304",
+        "description": "HEX BOLT 3/8-16 X 2 SS304",
+        "score": 0.7858,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10159",
+        "mfr_pn": "HXB.375-16X2.00-316",
+        "description": "HEX BOLT 3/8-16 X 2 SS316",
+        "score": 0.7858,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_047",
+    "customer": "TRV",
+    "line": 7,
+    "qty": 40,
+    "uom": "EA",
+    "source_snippet": "Our previous order of 40 each arrived damaged, please pack better.",
+    "extracted_text": "Our previous order of arrived damaged, please pack better",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_047",
+    "customer": "TRV",
+    "line": 14,
+    "qty": 500,
+    "uom": "EA",
+    "source_snippet": "Last month we bought 500 pcs from another vendor at a better price.",
+    "extracted_text": "Last month we bought from another vendor at a better price",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_060",
+    "customer": "BRW",
+    "line": 8,
+    "qty": 50,
+    "uom": "EA",
+    "source_snippet": "Add 50 pcs of the our P/N BRW-60340, 90 deg ell 1.5in threaded.",
+    "extracted_text": "our P/N BRW-60340, 90 deg ell 1.5in threaded",
+    "suggested": "SKU-10253",
+    "confidence": 0.4079,
+    "reason": "via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10253",
+        "mfr_pn": "DFS-EL90-24-CS",
+        "description": "90 DEG ELBOW 1-1/2 NPT CARBON STEEL",
+        "score": 0.7387,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10318",
+        "mfr_pn": "DFS-EL90-24-BR",
+        "description": "90 DEG ELBOW 1-1/2 NPT BRASS",
+        "score": 0.7375,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_060",
+    "customer": "BRW",
+    "line": 10,
+    "qty": 75,
+    "uom": "EA",
+    "source_snippet": "Also looking for 75 pcs: M10 x 1.5 x 40mm metric hex bolt class 8.8.",
+    "extracted_text": "M10 x 1.5 x 40mm metric hex bolt class 8.8",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_041",
+    "customer": "NWS",
+    "line": 10,
+    "qty": 24,
+    "uom": "EA",
+    "source_snippet": "2\t24\tEA\tNWS-76019\tHHCS,, 3/8in-16 x 1-1/4\"",
+    "extracted_text": "NWS-76019 HHCS,, 3/8in-16 x 1-1/4\"",
+    "suggested": "SKU-10320",
+    "confidence": 0.4343,
+    "reason": "via attr_filter+bm25; attrs agree: type,size,thread,length; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10320",
+        "mfr_pn": "HXB.375-16X1.25-G8",
+        "description": "HEX BOLT 3/8-16 X 1-1/4 GRADE 8 STEEL",
+        "score": 0.7886,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10473",
+        "mfr_pn": "HXB.375-16X1.25-ZN",
+        "description": "HEX BOLT 3/8-16 X 1-1/4 STEEL ZINC PLATED",
+        "score": 0.7882,
+        "via": [
+          "attr_filter"
+        ]
+      },
+      {
+        "sku": "SKU-10270",
+        "mfr_pn": "HXB.375-16X1.25-316",
+        "description": "HEX BOLT 3/8-16 X 1-1/4 SS316",
+        "score": 0.7878,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_041",
+    "customer": "NWS",
+    "line": 11,
+    "qty": 40,
+    "uom": "EA",
+    "source_snippet": "3\t40\tEA\tNWS-36881\tclose hex nipple 1-1/2in",
+    "extracted_text": "NWS-36881 close hex nipple 1-1/2in",
+    "suggested": "NO_MATCH",
+    "confidence": 0.4995,
+    "reason": "best candidate score 0.50 below no-match bar",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10058",
+        "mfr_pn": "KNP-150-S",
+        "description": "HEX NIPPLE 1-1/2 NPT SS316",
+        "score": 0.5005,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10102",
+        "mfr_pn": "KNP-150-B",
+        "description": "HEX NIPPLE 1-1/2 NPT BRASS",
+        "score": 0.5005,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10144",
+        "mfr_pn": "DFS-NIP-24-CS",
+        "description": "HEX NIPPLE 1-1/2 NPT CARBON STEEL",
+        "score": 0.4995,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_041",
+    "customer": "NWS",
+    "line": 14,
+    "qty": 150,
+    "uom": "EA",
+    "source_snippet": "6\t150\tEA\tNWS-18655\t1/2-13 x 1 1/4 hex bolt",
+    "extracted_text": "NWS-18655 1/2-13 x 1 1/4 hex bolt",
+    "suggested": "SKU-10396",
+    "confidence": 0.4392,
+    "reason": "via attr_filter+bm25; attrs agree: type,size,thread,length; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10396",
+        "mfr_pn": "HB-0813-20-S4",
+        "description": "HEX BOLT 1/2-13 X 1-1/4 SS304",
+        "score": 0.7933,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10321",
+        "mfr_pn": "HXB.500-13X1.25-316",
+        "description": "HEX BOLT 1/2-13 X 1-1/4 SS316",
+        "score": 0.7913,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10204",
+        "mfr_pn": "HB-0813-40-G8",
+        "description": "HEX BOLT 1/2-13 X 2-1/2 GRADE 8 STEEL",
+        "score": 0.3167,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_069",
+    "customer": "KIN",
+    "line": 8,
+    "qty": 25,
+    "uom": "EA",
+    "source_snippet": "1        25        EA                                           3\" carbon steel ball valve NPT",
+    "extracted_text": "3\" carbon steel ball valve NPT",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_069",
+    "customer": "KIN",
+    "line": 11,
+    "qty": 500,
+    "uom": "EA",
+    "source_snippet": "4        500       EA                                           BOLT HEX, ZINC PLATED, 0.50IN-13 X 2 1/2",
+    "extracted_text": "BOLT HEX, ZINC PLATED, 0.50IN-13 X 2 1/2",
+    "suggested": "NO_MATCH",
+    "confidence": 0.4938,
+    "reason": "best candidate score 0.51 below no-match bar",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10468",
+        "mfr_pn": "HB-0813-48-ZP",
+        "description": "HEX BOLT 1/2-13 X 3 STEEL ZINC PLATED",
+        "score": 0.5062,
+        "via": [
+          "attr_filter"
+        ]
+      },
+      {
+        "sku": "SKU-10434",
+        "mfr_pn": "HXB.500-13X2.00-ZN",
+        "description": "HEX BOLT 1/2-13 X 2 STEEL ZINC PLATED",
+        "score": 0.5044,
+        "via": [
+          "attr_filter"
+        ]
+      },
+      {
+        "sku": "SKU-10401",
+        "mfr_pn": "HXB.500-13X1.00-ZN",
+        "description": "HEX BOLT 1/2-13 X 1 STEEL ZINC PLATED",
+        "score": 0.5029,
+        "via": [
+          "attr_filter"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_132",
+    "customer": "GLD",
+    "line": 12,
+    "qty": 6,
+    "uom": "EA",
+    "source_snippet": "4. (6 pcs)  GLD-18897 swing ceck 1 1/4in socket weld",
+    "extracted_text": "GLD-18897 swing ceck 1 1/4in socket weld",
+    "suggested": "SKU-10002",
+    "confidence": 0.4087,
+    "reason": "via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10002",
+        "mfr_pn": "PV-CV-125-BR-SW",
+        "description": "SWING CHECK VALVE 1-1/4 SOCKET WELD BRASS",
+        "score": 0.743,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10041",
+        "mfr_pn": "DFS-CV20-CS-SW",
+        "description": "SWING CHECK VALVE 1-1/4 SOCKET WELD CARBON STEEL",
+        "score": 0.743,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10123",
+        "mfr_pn": "PV-CV-125-S6-SW",
+        "description": "SWING CHECK VALVE 1-1/4 SOCKET WELD SS316",
+        "score": 0.743,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_064",
+    "customer": "KIN",
+    "line": 9,
+    "qty": 1000,
+    "uom": "EA",
+    "source_snippet": "2       1000       EA        KIN-79698                         1-1/4 BV SW",
+    "extracted_text": "KIN-79698 1-1/4 BV SW",
+    "suggested": "SKU-10107",
+    "confidence": 0.4083,
+    "reason": "via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10107",
+        "mfr_pn": "DFS-BV20-CS-SW",
+        "description": "BALL VALVE 1-1/4 SOCKET WELD CARBON STEEL",
+        "score": 0.7423,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10466",
+        "mfr_pn": "PV-BV-125-S6-SW",
+        "description": "BALL VALVE 1-1/4 SOCKET WELD SS316",
+        "score": 0.7423,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10338",
+        "mfr_pn": "DFS-BV20-BR-SW",
+        "description": "BALL VALVE 1-1/4 SOCKET WELD BRASS",
+        "score": 0.7408,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_027",
+    "customer": "NWS",
+    "line": 8,
+    "qty": 50,
+    "uom": "EA",
+    "source_snippet": "1       50         EA                                          ACM HB-1409-48-S6 hex bolt 7/8 x 3 SS316",
+    "extracted_text": "ACM HB-1409-48-S6 hex bolt 7/8 x 3 SS316",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_027",
+    "customer": "NWS",
+    "line": 11,
+    "qty": 25,
+    "uom": "EA",
+    "source_snippet": "4       25         EA                                          3\" brass ball valve NPT",
+    "extracted_text": "3\" brass ball valve NPT",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_027",
+    "customer": "NWS",
+    "line": 15,
+    "qty": 50,
+    "uom": "PR",
+    "source_snippet": "8       50         PR                                          nitrile coated work gloves size M",
+    "extracted_text": "nitrile coated work gloves size M",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_080",
+    "customer": "ALP",
+    "line": 8,
+    "qty": 2,
+    "uom": "EA",
+    "source_snippet": "1        2         EA         PVCV05056SW",
+    "extracted_text": "PVCV05056SW",
+    "suggested": "SKU-10130",
+    "confidence": 0.4953,
+    "reason": "via fuzzy_pn; margin 0.07",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10130",
+        "mfr_pn": "PV-CV-050-S6-SW",
+        "description": "SWING CHECK VALVE 1/2 SOCKET WELD SS316",
+        "score": 0.7273,
+        "via": [
+          "fuzzy_pn"
+        ]
+      },
+      {
+        "sku": "SKU-10072",
+        "mfr_pn": "PV-BV-050-S6-SW",
+        "description": "BALL VALVE 1/2 SOCKET WELD SS316",
+        "score": 0.6545,
+        "via": [
+          "fuzzy_pn"
+        ]
+      },
+      {
+        "sku": "SKU-10131",
+        "mfr_pn": "PV-CV-075-S6-SW",
+        "description": "SWING CHECK VALVE 3/4 SOCKET WELD SS316",
+        "score": 0.6545,
+        "via": [
+          "fuzzy_pn"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_080",
+    "customer": "ALP",
+    "line": 13,
+    "qty": 50,
+    "uom": "EA",
+    "source_snippet": "6        50        EA                                            ALLEN CAP SCREW 1/4-28 X 2 1/2\" 304 STAINLESS",
+    "extracted_text": "ALLEN CAP SCREW 1/4-28 X 2 1/2\" 304 STAINLESS",
+    "suggested": "NO_MATCH",
+    "confidence": 0.4885,
+    "reason": "best candidate score 0.51 below no-match bar",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10426",
+        "mfr_pn": "SHC.250-28X3.00-304",
+        "description": "SOCKET HD CAP SCREW 1/4-28 X 3 SS304",
+        "score": 0.5115,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10241",
+        "mfr_pn": "SHC.250-28X2.50-ZN",
+        "description": "SOCKET HD CAP SCREW 1/4-28 X 2-1/2 STEEL ZINC PLATED",
+        "score": 0.5076,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10219",
+        "mfr_pn": "SC-0420-20-S4",
+        "description": "SOCKET HD CAP SCREW 1/4-20 X 1-1/4 SS304",
+        "score": 0.0381,
+        "via": [
+          "attr_filter"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_080",
+    "customer": "ALP",
+    "line": 14,
+    "qty": 24,
+    "uom": "EA",
+    "source_snippet": "7        24        EA                                            2-1/2\" brass ball valve NPT",
+    "extracted_text": "2-1/2\" brass ball valve NPT",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_008",
+    "customer": "CED",
+    "line": 14,
+    "qty": 25,
+    "uom": "EA",
+    "source_snippet": "* hex cap screw 5/8-11 x 0.50 GR8 - Qty: 25",
+    "extracted_text": "hex cap screw 5/8-11 x 0.50 GR8",
+    "suggested": "NO_MATCH",
+    "confidence": 0.4912,
+    "reason": "best candidate score 0.51 below no-match bar",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10261",
+        "mfr_pn": "HB-1011-16-G8",
+        "description": "HEX BOLT 5/8-11 X 1 GRADE 8 STEEL",
+        "score": 0.5088,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10176",
+        "mfr_pn": "HB-1011-24-G8",
+        "description": "HEX BOLT 5/8-11 X 1-1/2 GRADE 8 STEEL",
+        "score": 0.5078,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10089",
+        "mfr_pn": "HB-1011-20-G8",
+        "description": "HEX BOLT 5/8-11 X 1-1/4 GRADE 8 STEEL",
+        "score": 0.5074,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_073",
+    "customer": "TRV",
+    "line": 12,
+    "qty": 75,
+    "uom": "EA",
+    "source_snippet": "TRV-15233 1/4\" swing check S/W, qty 75",
+    "extracted_text": "TRV-15233 1/4\" swing check S/W",
+    "suggested": "SKU-10308",
+    "confidence": 0.4137,
+    "reason": "via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10308",
+        "mfr_pn": "PV-CV-025-CS-SW",
+        "description": "SWING CHECK VALVE 1/4 SOCKET WELD CARBON STEEL",
+        "score": 0.7446,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10078",
+        "mfr_pn": "DFS-CV04-BR-SW",
+        "description": "SWING CHECK VALVE 1/4 SOCKET WELD BRASS",
+        "score": 0.7415,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10260",
+        "mfr_pn": "DFS-CV04-S6-SW",
+        "description": "SWING CHECK VALVE 1/4 SOCKET WELD SS316",
+        "score": 0.7415,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_073",
+    "customer": "TRV",
+    "line": 16,
+    "qty": 4,
+    "uom": "EA",
+    "source_snippet": "- 3/4\" titanium 90 elbow NPT, 4 EA",
+    "extracted_text": "3/4\" titanium 90 elbow NPT",
+    "suggested": "NO_MATCH",
+    "confidence": 0.6141,
+    "reason": "best candidate score 0.39 below no-match bar",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10230",
+        "mfr_pn": "DFS-EL90-12-CS",
+        "description": "90 DEG ELBOW 3/4 NPT CARBON STEEL",
+        "score": 0.3859,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10259",
+        "mfr_pn": "KE9-075-S",
+        "description": "90 DEG ELBOW 3/4 NPT SS316",
+        "score": 0.3853,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10425",
+        "mfr_pn": "DFS-EL90-12-BR",
+        "description": "90 DEG ELBOW 3/4 NPT BRASS",
+        "score": 0.3846,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_073",
+    "customer": "TRV",
+    "line": 17,
+    "qty": 25,
+    "uom": "EA",
+    "source_snippet": "ACM HB-1409-48-S6 hex bolt 7/8 x 3 SS316 - qty 25",
+    "extracted_text": "ACM HB-1409-48-S6 hex bolt 7/8 x 3 SS316",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_009",
+    "customer": "KIN",
+    "line": 9,
+    "qty": 10,
+    "uom": "EA",
+    "source_snippet": "- our P/N KIN-26787, flat washer 0.75\" - Qty: 10",
+    "extracted_text": "our P/N KIN-26787, flat washer 0.75\"",
+    "suggested": "SKU-10291",
+    "confidence": 0.3676,
+    "reason": "via attr_filter+bm25; attrs agree: type,size; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10291",
+        "mfr_pn": "FLW.750-G8",
+        "description": "FLAT WASHER 3/4 GRADE 8 STEEL",
+        "score": 0.6661,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10282",
+        "mfr_pn": "FLW.750-316",
+        "description": "FLAT WASHER 3/4 SS316",
+        "score": 0.6651,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10453",
+        "mfr_pn": "FW-12-S4",
+        "description": "FLAT WASHER 3/4 SS304",
+        "score": 0.6605,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_009",
+    "customer": "KIN",
+    "line": 11,
+    "qty": 50,
+    "uom": "EA",
+    "source_snippet": "- 1/2\" PVC sch 80 tee socket, 50 each",
+    "extracted_text": "1/2\" PVC sch 80 tee socket",
+    "suggested": "NO_MATCH",
+    "confidence": 0.8571,
+    "reason": "best candidate score 0.14 below no-match bar",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10023",
+        "mfr_pn": "DFS-TEE-08-S6",
+        "description": "TEE 1/2 NPT SS316",
+        "score": 0.1429,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10168",
+        "mfr_pn": "DFS-TEE-08-CS",
+        "description": "TEE 1/2 NPT CARBON STEEL",
+        "score": 0.1425,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10459",
+        "mfr_pn": "KTE-050-B",
+        "description": "TEE 1/2 NPT BRASS",
+        "score": 0.1416,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_009",
+    "customer": "KIN",
+    "line": 12,
+    "qty": 5,
+    "uom": "EA",
+    "source_snippet": "M10 x 1.5 x 50mm metric hex bolt class 8.8 - (5 pcs)",
+    "extracted_text": "M10 x 1.5 x 50mm metric hex bolt class 8.8",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_071",
+    "customer": "CED",
+    "line": 11,
+    "qty": 150,
+    "uom": "EA",
+    "source_snippet": "4) hex nut 5/8in-28 zinc plated steel, qty 150",
+    "extracted_text": "hex nut 5/8in-28 zinc plated steel",
+    "suggested": "NO_MATCH",
+    "confidence": 0.9754,
+    "reason": "best candidate score 0.02 below no-match bar",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10225",
+        "mfr_pn": "HXN.625-11-304",
+        "description": "HEX NUT 5/8-11 SS304",
+        "score": 0.0246,
+        "via": [
+          "attr_filter"
+        ]
+      },
+      {
+        "sku": "SKU-10088",
+        "mfr_pn": "HN-1011-S6",
+        "description": "HEX NUT 5/8-11 SS316",
+        "score": 0.0228,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10439",
+        "mfr_pn": "HN-1011-G8",
+        "description": "HEX NUT 5/8-11 GRADE 8 STEEL",
+        "score": 0.0218,
+        "via": [
+          "attr_filter"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_071",
+    "customer": "CED",
+    "line": 15,
+    "qty": 500,
+    "uom": "EA",
+    "source_snippet": "Last month we bought 500 pcs from another vendor at a better price.",
+    "extracted_text": "Last month we bought from another vendor at a better price",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_147",
+    "customer": "PRT",
+    "line": 9,
+    "qty": 2,
+    "uom": "EA",
+    "source_snippet": "2        2         EA                                            1\" PVC sch 80 tee socket",
+    "extracted_text": "1\" PVC sch 80 tee socket",
+    "suggested": "NO_MATCH",
+    "confidence": 0.8573,
+    "reason": "best candidate score 0.14 below no-match bar",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10012",
+        "mfr_pn": "KTE-100-C",
+        "description": "TEE 1 NPT CARBON STEEL",
+        "score": 0.1427,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10275",
+        "mfr_pn": "DFS-TEE-16-S6",
+        "description": "TEE 1 NPT SS316",
+        "score": 0.1412,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10032",
+        "mfr_pn": "KTE-100-B",
+        "description": "TEE 1 NPT BRASS",
+        "score": 0.1395,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_048",
+    "customer": "ALP",
+    "line": 11,
+    "qty": 40,
+    "uom": "RL",
+    "source_snippet": "* 40 rolls  PTFE thread seal tape 3/4in x 520in",
+    "extracted_text": "PTFE thread seal tape 3/4in x 520in",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_048",
+    "customer": "ALP",
+    "line": 12,
+    "qty": 24,
+    "uom": "EA",
+    "source_snippet": "- elbow 45 0.25 in, Kestrel Supply - Qty: 24",
+    "extracted_text": "elbow 45 0.25 in, Kestrel Supply",
+    "suggested": "NO_MATCH",
+    "confidence": 0.4507,
+    "reason": "best candidate score 0.55 below no-match bar",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10042",
+        "mfr_pn": "KE4-025-C",
+        "description": "45 DEG ELBOW 1/4 NPT CARBON STEEL",
+        "score": 0.5493,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10247",
+        "mfr_pn": "KE4-025-B",
+        "description": "45 DEG ELBOW 1/4 NPT BRASS",
+        "score": 0.5472,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10484",
+        "mfr_pn": "DFS-EL45-04-S6",
+        "description": "45 DEG ELBOW 1/4 NPT SS316",
+        "score": 0.3496,
+        "via": [
+          "attr_filter"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_144",
+    "customer": "NWS",
+    "line": 9,
+    "qty": 5,
+    "uom": "EA",
+    "source_snippet": "1 | 5 | EA | NWS-16923 | 3/4-10 finished hex nut",
+    "extracted_text": "NWS-16923 3/4-10 finished hex nut",
+    "suggested": "SKU-10114",
+    "confidence": 0.4091,
+    "reason": "via attr_filter+bm25; attrs agree: type,size,thread; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10114",
+        "mfr_pn": "HN-1210-S4",
+        "description": "HEX NUT 3/4-10 SS304",
+        "score": 0.7411,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10279",
+        "mfr_pn": "HXN.750-10-G8",
+        "description": "HEX NUT 3/4-10 GRADE 8 STEEL",
+        "score": 0.74,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10087",
+        "mfr_pn": "HXN.750-10-ZN",
+        "description": "HEX NUT 3/4-10 STEEL ZINC PLATED",
+        "score": 0.7394,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_082",
+    "customer": "TRV",
+    "line": 11,
+    "qty": 200,
+    "uom": "EA",
+    "source_snippet": "Also looking for 200 pcs: our P/N TRV-99358, flat washer .3125.",
+    "extracted_text": "our P/N TRV-99358, flat washer .3125",
+    "suggested": "SKU-10057",
+    "confidence": 0.3693,
+    "reason": "via attr_filter+bm25; attrs agree: type,size; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10057",
+        "mfr_pn": "FLW.312-ZN",
+        "description": "FLAT WASHER 5/16 STEEL ZINC PLATED",
+        "score": 0.6667,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10179",
+        "mfr_pn": "FW-05-G8",
+        "description": "FLAT WASHER 5/16 GRADE 8 STEEL",
+        "score": 0.6645,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10025",
+        "mfr_pn": "FW-05-S4",
+        "description": "FLAT WASHER 5/16 SS304",
+        "score": 0.6619,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_126",
+    "customer": "HOL",
+    "line": 7,
+    "qty": 500,
+    "uom": "EA",
+    "source_snippet": "Last month we bought 500 pcs from another vendor at a better price.",
+    "extracted_text": "Last month we bought from another vendor at a better price",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_126",
+    "customer": "HOL",
+    "line": 12,
+    "qty": 200,
+    "uom": "EA",
+    "source_snippet": "3\t200\tEA\tHOL-89861\tcap 1",
+    "extracted_text": "HOL-89861 cap 1",
+    "suggested": "NO_MATCH",
+    "confidence": 0.5107,
+    "reason": "best candidate score 0.49 below no-match bar",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10371",
+        "mfr_pn": "KCA-100-B",
+        "description": "PIPE CAP 1 NPT BRASS",
+        "score": 0.4893,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10305",
+        "mfr_pn": "DFS-CAP-16-CS",
+        "description": "PIPE CAP 1 NPT CARBON STEEL",
+        "score": 0.4885,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10463",
+        "mfr_pn": "DFS-CAP-16-S6",
+        "description": "PIPE CAP 1 NPT SS316",
+        "score": 0.4875,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_126",
+    "customer": "HOL",
+    "line": 16,
+    "qty": 2,
+    "uom": "EA",
+    "source_snippet": "7\t2\tEA\tHOL-12292\t2\" straight tee",
+    "extracted_text": "HOL-12292 2\" straight tee",
+    "suggested": "NO_MATCH",
+    "confidence": 0.5107,
+    "reason": "best candidate score 0.49 below no-match bar",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10478",
+        "mfr_pn": "KTE-200-B",
+        "description": "TEE 2 NPT BRASS",
+        "score": 0.4893,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10001",
+        "mfr_pn": "DFS-TEE-32-CS",
+        "description": "TEE 2 NPT CARBON STEEL",
+        "score": 0.4885,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10312",
+        "mfr_pn": "DFS-TEE-32-S6",
+        "description": "TEE 2 NPT SS316",
+        "score": 0.4875,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_126",
+    "customer": "HOL",
+    "line": 17,
+    "qty": 25,
+    "uom": "EA",
+    "source_snippet": "8\t25\tEA\t\tHHCS 3/8\"-18 x 1 316 SS",
+    "extracted_text": "HHCS 3/8\"-18 x 1 316 SS",
+    "suggested": "NO_MATCH",
+    "confidence": 0.969,
+    "reason": "best candidate score 0.03 below no-match bar",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10010",
+        "mfr_pn": "HB-0616-12-S4",
+        "description": "HEX BOLT 3/8-16 X 3/4 SS304",
+        "score": 0.031,
+        "via": [
+          "attr_filter"
+        ]
+      },
+      {
+        "sku": "SKU-10270",
+        "mfr_pn": "HXB.375-16X1.25-316",
+        "description": "HEX BOLT 3/8-16 X 1-1/4 SS316",
+        "score": 0.0307,
+        "via": [
+          "attr_filter"
+        ]
+      },
+      {
+        "sku": "SKU-10159",
+        "mfr_pn": "HXB.375-16X2.00-316",
+        "description": "HEX BOLT 3/8-16 X 2 SS316",
+        "score": 0.0306,
+        "via": [
+          "attr_filter"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_014",
+    "customer": "NWS",
+    "line": 10,
+    "qty": 20,
+    "uom": "EA",
+    "source_snippet": "3        20        EA                                           hex cap screw, Gr. 8, 0.62\"-18 x 1\"",
+    "extracted_text": "hex cap screw, Gr. 8, 0.62\"-18 x 1\"",
+    "suggested": "NO_MATCH",
+    "confidence": 0.4933,
+    "reason": "best candidate score 0.51 below no-match bar",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10261",
+        "mfr_pn": "HB-1011-16-G8",
+        "description": "HEX BOLT 5/8-11 X 1 GRADE 8 STEEL",
+        "score": 0.5067,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10176",
+        "mfr_pn": "HB-1011-24-G8",
+        "description": "HEX BOLT 5/8-11 X 1-1/2 GRADE 8 STEEL",
+        "score": 0.0308,
+        "via": [
+          "attr_filter"
+        ]
+      },
+      {
+        "sku": "SKU-10089",
+        "mfr_pn": "HB-1011-20-G8",
+        "description": "HEX BOLT 5/8-11 X 1-1/4 GRADE 8 STEEL",
+        "score": 0.0303,
+        "via": [
+          "attr_filter"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_088",
+    "customer": "PRT",
+    "line": 8,
+    "qty": 20,
+    "uom": "EA",
+    "source_snippet": "1        20        EA                                            3/4in-10 x 2 allne cap screw",
+    "extracted_text": "3/4in-10 x 2 allne cap screw",
+    "suggested": "SKU-10211",
+    "confidence": 0.4362,
+    "reason": "via attr_filter+bm25; attrs agree: type,size,thread,length; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10211",
+        "mfr_pn": "SC-1210-32-S6",
+        "description": "SOCKET HD CAP SCREW 3/4-10 X 2 SS316",
+        "score": 0.7911,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10464",
+        "mfr_pn": "SHC.750-10X2.00-G8",
+        "description": "SOCKET HD CAP SCREW 3/4-10 X 2 GRADE 8 STEEL",
+        "score": 0.7903,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10022",
+        "mfr_pn": "SC-1210-40-S6",
+        "description": "SOCKET HD CAP SCREW 3/4-10 X 2-1/2 SS316",
+        "score": 0.3166,
+        "via": [
+          "attr_filter"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_088",
+    "customer": "PRT",
+    "line": 12,
+    "qty": 50,
+    "uom": "EA",
+    "source_snippet": "5        50        EA                                            3/4\" titanium 90 elbow NPT",
+    "extracted_text": "3/4\" titanium 90 elbow NPT",
+    "suggested": "NO_MATCH",
+    "confidence": 0.6141,
+    "reason": "best candidate score 0.39 below no-match bar",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10230",
+        "mfr_pn": "DFS-EL90-12-CS",
+        "description": "90 DEG ELBOW 3/4 NPT CARBON STEEL",
+        "score": 0.3859,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10259",
+        "mfr_pn": "KE9-075-S",
+        "description": "90 DEG ELBOW 3/4 NPT SS316",
+        "score": 0.3853,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10425",
+        "mfr_pn": "DFS-EL90-12-BR",
+        "description": "90 DEG ELBOW 3/4 NPT BRASS",
+        "score": 0.3846,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_105",
+    "customer": "NWS",
+    "line": 8,
+    "qty": 150,
+    "uom": "EA",
+    "source_snippet": "1        150       EA                                            3\" carbon steel ball valve NPT",
+    "extracted_text": "3\" carbon steel ball valve NPT",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_121",
+    "customer": "MRC",
+    "line": 16,
+    "qty": 40,
+    "uom": "EA",
+    "source_snippet": "Our previous order of 40 each arrived damaged, please pack better.",
+    "extracted_text": "Our previous order of arrived damaged, please pack better",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_040",
+    "customer": "HOL",
+    "line": 7,
+    "qty": 40,
+    "uom": "EA",
+    "source_snippet": "Our previous order of 40 each arrived damaged, please pack better.",
+    "extracted_text": "Our previous order of arrived damaged, please pack better",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_040",
+    "customer": "HOL",
+    "line": 9,
+    "qty": 40,
+    "uom": "EA",
+    "source_snippet": "Please also quote 40 each allen cap screw 5/8-13 x 3 ZP.",
+    "extracted_text": "allen cap screw 5/8-13 x 3 ZP",
+    "suggested": "NO_MATCH",
+    "confidence": 0.4858,
+    "reason": "best candidate score 0.51 below no-match bar",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10169",
+        "mfr_pn": "SC-1011-48-ZP",
+        "description": "SOCKET HD CAP SCREW 5/8-11 X 3 STEEL ZINC PLATED",
+        "score": 0.5142,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10209",
+        "mfr_pn": "SC-1011-16-ZP",
+        "description": "SOCKET HD CAP SCREW 5/8-11 X 1 STEEL ZINC PLATED",
+        "score": 0.038,
+        "via": [
+          "attr_filter"
+        ]
+      },
+      {
+        "sku": "SKU-10289",
+        "mfr_pn": "SHC.625-11X2.50-ZN",
+        "description": "SOCKET HD CAP SCREW 5/8-11 X 2-1/2 STEEL ZINC PLATED",
+        "score": 0.0353,
+        "via": [
+          "attr_filter"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_040",
+    "customer": "HOL",
+    "line": 11,
+    "qty": 25,
+    "uom": "EA",
+    "source_snippet": "Also looking for 25 EA: HOL-89861 end cap, 1in NPT.",
+    "extracted_text": "HOL-89861 end cap, 1in NPT",
+    "suggested": "SKU-10371",
+    "confidence": 0.406,
+    "reason": "via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10371",
+        "mfr_pn": "KCA-100-B",
+        "description": "PIPE CAP 1 NPT BRASS",
+        "score": 0.7356,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10305",
+        "mfr_pn": "DFS-CAP-16-CS",
+        "description": "PIPE CAP 1 NPT CARBON STEEL",
+        "score": 0.7345,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10463",
+        "mfr_pn": "DFS-CAP-16-S6",
+        "description": "PIPE CAP 1 NPT SS316",
+        "score": 0.733,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_127",
+    "customer": "PRT",
+    "line": 9,
+    "qty": 25,
+    "uom": "RL",
+    "source_snippet": "2       25         RL                                          PTFE thread seal tape 3/4in x 520in",
+    "extracted_text": "PTFE thread seal tape 3/4in x 520in",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_146",
+    "customer": "BRW",
+    "line": 10,
+    "qty": 250,
+    "uom": "EA",
+    "source_snippet": "2 | 250 | EA |  | 7/8-9 x 4-1/2 hex bolt 316 SS",
+    "extracted_text": "7/8-9 x 4-1/2 hex bolt 316 SS",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_146",
+    "customer": "BRW",
+    "line": 12,
+    "qty": 10,
+    "uom": "EA",
+    "source_snippet": "4 | 10 | EA | BRW-32335 | BV 0.75 threaded",
+    "extracted_text": "BRW-32335 BV 0.75 threaded",
+    "suggested": "SKU-10052",
+    "confidence": 0.4107,
+    "reason": "via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10052",
+        "mfr_pn": "DFS-BV12-CS-NPT",
+        "description": "BALL VALVE 3/4 NPT CARBON STEEL",
+        "score": 0.743,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10271",
+        "mfr_pn": "DFS-BV12-BR-NPT",
+        "description": "BALL VALVE 3/4 NPT BRASS",
+        "score": 0.7415,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10073",
+        "mfr_pn": "PV-BV-075-BR-SW",
+        "description": "BALL VALVE 3/4 SOCKET WELD BRASS",
+        "score": 0.1463,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_146",
+    "customer": "BRW",
+    "line": 13,
+    "qty": 20,
+    "uom": "EA",
+    "source_snippet": "5 | 20 | EA |  | 1/2\" titanium 90 elbow NPT",
+    "extracted_text": "1/2\" titanium 90 elbow NPT",
+    "suggested": "NO_MATCH",
+    "confidence": 0.6139,
+    "reason": "best candidate score 0.39 below no-match bar",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10046",
+        "mfr_pn": "KE9-050-C",
+        "description": "90 DEG ELBOW 1/2 NPT CARBON STEEL",
+        "score": 0.3861,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10458",
+        "mfr_pn": "KE9-050-B",
+        "description": "90 DEG ELBOW 1/2 NPT BRASS",
+        "score": 0.3846,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10421",
+        "mfr_pn": "DFS-EL90-08-S6",
+        "description": "90 DEG ELBOW 1/2 NPT SS316",
+        "score": 0.3839,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_146",
+    "customer": "BRW",
+    "line": 14,
+    "qty": 4,
+    "uom": "EA",
+    "source_snippet": "6 | 4 | EA | BRW-92235 | swing check 0.25 in SW",
+    "extracted_text": "BRW-92235 swing check 0.25 in SW",
+    "suggested": "SKU-10308",
+    "confidence": 0.4137,
+    "reason": "via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10308",
+        "mfr_pn": "PV-CV-025-CS-SW",
+        "description": "SWING CHECK VALVE 1/4 SOCKET WELD CARBON STEEL",
+        "score": 0.7446,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10078",
+        "mfr_pn": "DFS-CV04-BR-SW",
+        "description": "SWING CHECK VALVE 1/4 SOCKET WELD BRASS",
+        "score": 0.7415,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10260",
+        "mfr_pn": "DFS-CV04-S6-SW",
+        "description": "SWING CHECK VALVE 1/4 SOCKET WELD SS316",
+        "score": 0.7415,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_054",
+    "customer": "TRV",
+    "line": 11,
+    "qty": 25,
+    "uom": "EA",
+    "source_snippet": "4) ALLEN CAP SCREW,, 0.75IN X 1 UNC, 25 pc",
+    "extracted_text": "ALLEN CAP SCREW,, 0.75IN X 1 UNC",
+    "suggested": "SKU-10234",
+    "confidence": 0.4357,
+    "reason": "via attr_filter+bm25; attrs agree: type,size,thread,length; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10234",
+        "mfr_pn": "SHC.750-10X1.00-ZN",
+        "description": "SOCKET HD CAP SCREW 3/4-10 X 1 STEEL ZINC PLATED",
+        "score": 0.7912,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10061",
+        "mfr_pn": "SHC.750-10X1.00-316",
+        "description": "SOCKET HD CAP SCREW 3/4-10 X 1 SS316",
+        "score": 0.7908,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10121",
+        "mfr_pn": "SC-1210-48-S6",
+        "description": "SOCKET HD CAP SCREW 3/4-10 X 3 SS316",
+        "score": 0.3161,
+        "via": [
+          "attr_filter"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_038",
+    "customer": "CED",
+    "line": 17,
+    "qty": 40,
+    "uom": "EA",
+    "source_snippet": "Our previous order of 40 each arrived damaged, please pack better.",
+    "extracted_text": "Our previous order of arrived damaged, please pack better",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_135",
+    "customer": "GLD",
+    "line": 11,
+    "qty": 40,
+    "uom": "EA",
+    "source_snippet": "Our previous order of 40 each arrived damaged, please pack better.",
+    "extracted_text": "Our previous order of arrived damaged, please pack better",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_135",
+    "customer": "GLD",
+    "line": 12,
+    "qty": 1000,
+    "uom": "EA",
+    "source_snippet": "We need 1000 each of GLD-69992 end cap, 1/4in NPT.",
+    "extracted_text": "GLD-69992 end cap, 1/4in NPT",
+    "suggested": "SKU-10322",
+    "confidence": 0.4101,
+    "reason": "via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10322",
+        "mfr_pn": "KCA-025-C",
+        "description": "PIPE CAP 1/4 NPT CARBON STEEL",
+        "score": 0.7411,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10483",
+        "mfr_pn": "KCA-025-B",
+        "description": "PIPE CAP 1/4 NPT BRASS",
+        "score": 0.7392,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10246",
+        "mfr_pn": "DFS-CAP-04-S6",
+        "description": "PIPE CAP 1/4 NPT SS316",
+        "score": 0.7365,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_110",
+    "customer": "ALP",
+    "line": 12,
+    "qty": 150,
+    "uom": "EA",
+    "source_snippet": "5        150       EA                                            1/4-10 hex nut zinc",
+    "extracted_text": "1/4-10 hex nut zinc",
+    "suggested": "NO_MATCH",
+    "confidence": 0.6098,
+    "reason": "best candidate score 0.39 below no-match bar",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10236",
+        "mfr_pn": "HN-0420-ZP",
+        "description": "HEX NUT 1/4-20 STEEL ZINC PLATED",
+        "score": 0.3902,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10327",
+        "mfr_pn": "HN-0428-ZP",
+        "description": "HEX NUT 1/4-28 STEEL ZINC PLATED",
+        "score": 0.3883,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10365",
+        "mfr_pn": "HXN.250-20-G8",
+        "description": "HEX NUT 1/4-20 GRADE 8 STEEL",
+        "score": 0.0286,
+        "via": [
+          "attr_filter"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_072",
+    "customer": "BRW",
+    "line": 8,
+    "qty": 100,
+    "uom": "EA",
+    "source_snippet": "1       100        EA        BRW-10927                          hex nut 1/2-20",
+    "extracted_text": "BRW-10927 hex nut 1/2-20",
+    "suggested": "SKU-10203",
+    "confidence": 0.4116,
+    "reason": "via attr_filter+bm25; attrs agree: type,size,thread; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10203",
+        "mfr_pn": "HN-0820-G8",
+        "description": "HEX NUT 1/2-20 GRADE 8 STEEL",
+        "score": 0.7414,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10148",
+        "mfr_pn": "HXN.500-20-ZN",
+        "description": "HEX NUT 1/2-20 STEEL ZINC PLATED",
+        "score": 0.7385,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10251",
+        "mfr_pn": "HXN.500-20-316",
+        "description": "HEX NUT 1/2-20 SS316",
+        "score": 0.738,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_072",
+    "customer": "BRW",
+    "line": 12,
+    "qty": 2,
+    "uom": "EA",
+    "source_snippet": "5       2          EA                                           3/8-24 x .75 bolt hex zinc platd",
+    "extracted_text": "3/8-24 x .75 bolt hex zinc platd",
+    "suggested": "NO_MATCH",
+    "confidence": 0.4879,
+    "reason": "best candidate score 0.51 below no-match bar",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10009",
+        "mfr_pn": "HB-0624-40-ZP",
+        "description": "HEX BOLT 3/8-24 X 2-1/2 STEEL ZINC PLATED",
+        "score": 0.5121,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10446",
+        "mfr_pn": "HB-0624-24-ZP",
+        "description": "HEX BOLT 3/8-24 X 1-1/2 STEEL ZINC PLATED",
+        "score": 0.5121,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10375",
+        "mfr_pn": "HB-0616-12-ZP",
+        "description": "HEX BOLT 3/8-16 X 3/4 STEEL ZINC PLATED",
+        "score": 0.5116,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_072",
+    "customer": "BRW",
+    "line": 16,
+    "qty": 10,
+    "uom": "EA",
+    "source_snippet": "9       10         EA                                           .5-20 x 1-1/2 hex bolt",
+    "extracted_text": ".5-20 x 1-1/2 hex bolt",
+    "suggested": "SKU-10471",
+    "confidence": 0.4382,
+    "reason": "via attr_filter+bm25; attrs agree: type,size,thread,length; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10471",
+        "mfr_pn": "HB-0820-24-G8",
+        "description": "HEX BOLT 1/2-20 X 1-1/2 GRADE 8 STEEL",
+        "score": 0.7939,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10374",
+        "mfr_pn": "HB-0820-24-S6",
+        "description": "HEX BOLT 1/2-20 X 1-1/2 SS316",
+        "score": 0.7928,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10229",
+        "mfr_pn": "HXB.500-20X1.50-304",
+        "description": "HEX BOLT 1/2-20 X 1-1/2 SS304",
+        "score": 0.7908,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_006",
+    "customer": "ALP",
+    "line": 8,
+    "qty": 10,
+    "uom": "EA",
+    "source_snippet": "Please also quote 10 pcs ACM HB-1410-48-S6 hex bolt 7/8 x 3 SS316.",
+    "extracted_text": "ACM HB-1410-48-S6 hex bolt 7/8 x 3 SS316",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_006",
+    "customer": "ALP",
+    "line": 9,
+    "qty": 25,
+    "uom": "EA",
+    "source_snippet": "Add 25 pieces of the 1\" PVC sch 80 tee socket.",
+    "extracted_text": "1\" PVC sch 80 tee socket",
+    "suggested": "NO_MATCH",
+    "confidence": 0.8573,
+    "reason": "best candidate score 0.14 below no-match bar",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10012",
+        "mfr_pn": "KTE-100-C",
+        "description": "TEE 1 NPT CARBON STEEL",
+        "score": 0.1427,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10275",
+        "mfr_pn": "DFS-TEE-16-S6",
+        "description": "TEE 1 NPT SS316",
+        "score": 0.1412,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10032",
+        "mfr_pn": "KTE-100-B",
+        "description": "TEE 1 NPT BRASS",
+        "score": 0.1395,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_029",
+    "customer": "HOL",
+    "line": 12,
+    "qty": 10,
+    "uom": "EA",
+    "source_snippet": "5) HOL-26150 3/8in close hex nipple - 10 pc",
+    "extracted_text": "HOL-26150 3/8in close hex nipple",
+    "suggested": "NO_MATCH",
+    "confidence": 0.4962,
+    "reason": "best candidate score 0.50 below no-match bar",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10208",
+        "mfr_pn": "KNP-038-C",
+        "description": "HEX NIPPLE 3/8 NPT CARBON STEEL",
+        "score": 0.5038,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10145",
+        "mfr_pn": "DFS-NIP-06-BR",
+        "description": "HEX NIPPLE 3/8 NPT BRASS",
+        "score": 0.5,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10278",
+        "mfr_pn": "DFS-NIP-06-S6",
+        "description": "HEX NIPPLE 3/8 NPT SS316",
+        "score": 0.5,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_029",
+    "customer": "HOL",
+    "line": 16,
+    "qty": 40,
+    "uom": "EA",
+    "source_snippet": "Our previous order of 40 each arrived damaged, please pack better.",
+    "extracted_text": "Our previous order of arrived damaged, please pack better",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_007",
+    "customer": "NWS",
+    "line": 11,
+    "qty": 4,
+    "uom": "EA",
+    "source_snippet": "4        4         EA                                            1/4\" x 1.25 UNF hex head bolt zinc plated",
+    "extracted_text": "1/4\" x 1.25 UNF hex head bolt zinc plated",
+    "suggested": "NO_MATCH",
+    "confidence": 0.4908,
+    "reason": "best candidate score 0.51 below no-match bar",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10026",
+        "mfr_pn": "HXB.250-28X0.50-ZN",
+        "description": "HEX BOLT 1/4-28 X 1/2 STEEL ZINC PLATED",
+        "score": 0.5092,
+        "via": [
+          "attr_filter"
+        ]
+      },
+      {
+        "sku": "SKU-10124",
+        "mfr_pn": "HB-0428-24-ZP",
+        "description": "HEX BOLT 1/4-28 X 1-1/2 STEEL ZINC PLATED",
+        "score": 0.5083,
+        "via": [
+          "attr_filter"
+        ]
+      },
+      {
+        "sku": "SKU-10085",
+        "mfr_pn": "HB-0428-12-ZP",
+        "description": "HEX BOLT 1/4-28 X 3/4 STEEL ZINC PLATED",
+        "score": 0.5064,
+        "via": [
+          "attr_filter"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_051",
+    "customer": "CED",
+    "line": 12,
+    "qty": 4,
+    "uom": "EA",
+    "source_snippet": "4\t4\tEA\t\tHEX HEAD BOLT, 304 SS, 0.62\"-11 X 1",
+    "extracted_text": "HEX HEAD BOLT, 304 SS, 0.62\"-11 X 1",
+    "suggested": "NO_MATCH",
+    "confidence": 0.4962,
+    "reason": "best candidate score 0.50 below no-match bar",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10407",
+        "mfr_pn": "HXB.625-11X2.50-304",
+        "description": "HEX BOLT 5/8-11 X 2-1/2 SS304",
+        "score": 0.5038,
+        "via": [
+          "attr_filter"
+        ]
+      },
+      {
+        "sku": "SKU-10128",
+        "mfr_pn": "HXB.625-11X1.00-316",
+        "description": "HEX BOLT 5/8-11 X 1 SS316",
+        "score": 0.5032,
+        "via": [
+          "attr_filter"
+        ]
+      },
+      {
+        "sku": "SKU-10261",
+        "mfr_pn": "HB-1011-16-G8",
+        "description": "HEX BOLT 5/8-11 X 1 GRADE 8 STEEL",
+        "score": 0.4996,
+        "via": [
+          "attr_filter"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_051",
+    "customer": "CED",
+    "line": 14,
+    "qty": 150,
+    "uom": "EA",
+    "source_snippet": "6\t150\tEA\t\tM12 x 1.5 x 50mm metric hex bolt class 8.8",
+    "extracted_text": "M12 x 1.5 x 50mm metric hex bolt class 8.8",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_075",
+    "customer": "NWS",
+    "line": 11,
+    "qty": 25,
+    "uom": "EA",
+    "source_snippet": "* our P/N NWS-28650, HHCS 1/2-13 x 2.5\", 25 pcs",
+    "extracted_text": "our P/N NWS-28650, HHCS 1/2-13 x 2.5\"",
+    "suggested": "SKU-10196",
+    "confidence": 0.4354,
+    "reason": "via attr_filter+bm25; attrs agree: type,size,thread,length; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10196",
+        "mfr_pn": "HB-0813-40-S6",
+        "description": "HEX BOLT 1/2-13 X 2-1/2 SS316",
+        "score": 0.7904,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10204",
+        "mfr_pn": "HB-0813-40-G8",
+        "description": "HEX BOLT 1/2-13 X 2-1/2 GRADE 8 STEEL",
+        "score": 0.7899,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10330",
+        "mfr_pn": "HXB.500-13X1.50-G8",
+        "description": "HEX BOLT 1/2-13 X 1-1/2 GRADE 8 STEEL",
+        "score": 0.3188,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_075",
+    "customer": "NWS",
+    "line": 13,
+    "qty": 50,
+    "uom": "EA",
+    "source_snippet": "- our P/N NWS-29450, SHCS .375 x 1 UNC - qty 50",
+    "extracted_text": "our P/N NWS-29450, SHCS .375 x 1 UNC",
+    "suggested": "SKU-10264",
+    "confidence": 0.4379,
+    "reason": "via attr_filter+bm25; attrs agree: type,size,thread,length; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10264",
+        "mfr_pn": "SHC.375-16X1.00-304",
+        "description": "SOCKET HD CAP SCREW 3/8-16 X 1 SS304",
+        "score": 0.7941,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10187",
+        "mfr_pn": "SC-0616-16-S6",
+        "description": "SOCKET HD CAP SCREW 3/8-16 X 1 SS316",
+        "score": 0.7933,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10254",
+        "mfr_pn": "SHC.375-24X1.00-ZN",
+        "description": "SOCKET HD CAP SCREW 3/8-24 X 1 STEEL ZINC PLATED",
+        "score": 0.3195,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_074",
+    "customer": "PRT",
+    "line": 9,
+    "qty": 200,
+    "uom": "EA",
+    "source_snippet": "2        200       EA         DF5TEE08CS",
+    "extracted_text": "DF5TEE08CS",
+    "suggested": "SKU-10168",
+    "confidence": 0.4997,
+    "reason": "via fuzzy_pn; margin 0.08",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10168",
+        "mfr_pn": "DFS-TEE-08-CS",
+        "description": "TEE 1/2 NPT CARBON STEEL",
+        "score": 0.72,
+        "via": [
+          "fuzzy_pn"
+        ]
+      },
+      {
+        "sku": "SKU-10023",
+        "mfr_pn": "DFS-TEE-08-S6",
+        "description": "TEE 1/2 NPT SS316",
+        "score": 0.64,
+        "via": [
+          "fuzzy_pn"
+        ]
+      },
+      {
+        "sku": "SKU-10339",
+        "mfr_pn": "DFS-TEE-20-CS",
+        "description": "TEE 1-1/4 NPT CARBON STEEL",
+        "score": 0.64,
+        "via": [
+          "fuzzy_pn"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_131",
+    "customer": "HOL",
+    "line": 9,
+    "qty": 25,
+    "uom": "EA",
+    "source_snippet": "1) 25 pc  bolt hex 3/4-10 x 3",
+    "extracted_text": "bolt hex 3/4-10 x 3",
+    "suggested": "SKU-10319",
+    "confidence": 0.4369,
+    "reason": "via attr_filter+bm25; attrs agree: type,size,thread,length; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10319",
+        "mfr_pn": "HB-1210-48-ZP",
+        "description": "HEX BOLT 3/4-10 X 3 STEEL ZINC PLATED",
+        "score": 0.7928,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10377",
+        "mfr_pn": "HB-1210-48-S4",
+        "description": "HEX BOLT 3/4-10 X 3 SS304",
+        "score": 0.7922,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10408",
+        "mfr_pn": "HB-1210-16-G8",
+        "description": "HEX BOLT 3/4-10 X 1 GRADE 8 STEEL",
+        "score": 0.3166,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_131",
+    "customer": "HOL",
+    "line": 10,
+    "qty": 24,
+    "uom": "EA",
+    "source_snippet": "2. 24 pcs  HOL-80091 BV 1 1/2\" S/W",
+    "extracted_text": "HOL-80091 BV 1 1/2\" S/W",
+    "suggested": "SKU-10069",
+    "confidence": 0.4131,
+    "reason": "via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10069",
+        "mfr_pn": "PV-BV-150-CS-SW",
+        "description": "BALL VALVE 1-1/2 SOCKET WELD CARBON STEEL",
+        "score": 0.7433,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10184",
+        "mfr_pn": "DFS-BV24-BR-SW",
+        "description": "BALL VALVE 1-1/2 SOCKET WELD BRASS",
+        "score": 0.7401,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10482",
+        "mfr_pn": "DFS-BV24-S6-SW",
+        "description": "BALL VALVE 1-1/2 SOCKET WELD SS316",
+        "score": 0.7401,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_131",
+    "customer": "HOL",
+    "line": 13,
+    "qty": 40,
+    "uom": "EA",
+    "source_snippet": "Our previous order of 40 each arrived damaged, please pack better.",
+    "extracted_text": "Our previous order of arrived damaged, please pack better",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_032",
+    "customer": "PRT",
+    "line": 9,
+    "qty": 12,
+    "uom": "PR",
+    "source_snippet": "Please also quote 12 pr nitrile coated work gloves size M.",
+    "extracted_text": "nitrile coated work gloves size M",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_032",
+    "customer": "PRT",
+    "line": 14,
+    "qty": 40,
+    "uom": "EA",
+    "source_snippet": "Our previous order of 40 each arrived damaged, please pack better.",
+    "extracted_text": "Our previous order of arrived damaged, please pack better",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_016",
+    "customer": "CED",
+    "line": 16,
+    "qty": 40,
+    "uom": "EA",
+    "source_snippet": "Our previous order of 40 each arrived damaged, please pack better.",
+    "extracted_text": "Our previous order of arrived damaged, please pack better",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_024",
+    "customer": "KIN",
+    "line": 12,
+    "qty": 500,
+    "uom": "EA",
+    "source_snippet": "Please also quote 500 pcs KIN-59505 - 0.50 hex nipple FNPT.",
+    "extracted_text": "KIN-59505 - 0.50 hex nipple FNPT",
+    "suggested": "SKU-10120",
+    "confidence": 0.4115,
+    "reason": "via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10120",
+        "mfr_pn": "KNP-050-S",
+        "description": "HEX NIPPLE 1/2 NPT SS316",
+        "score": 0.7423,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10216",
+        "mfr_pn": "DFS-NIP-08-BR",
+        "description": "HEX NIPPLE 1/2 NPT BRASS",
+        "score": 0.7399,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_024",
+    "customer": "KIN",
+    "line": 13,
+    "qty": 500,
+    "uom": "EA",
+    "source_snippet": "Last month we bought 500 pcs from another vendor at a better price.",
+    "extracted_text": "Last month we bought from another vendor at a better price",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_062",
+    "customer": "TRV",
+    "line": 12,
+    "qty": 40,
+    "uom": "EA",
+    "source_snippet": "3 | 40 | EA |  | 3/4\"-13 x 1-1/2in bolt hex GR8",
+    "extracted_text": "3/4\"-13 x 1-1/2in bolt hex GR8",
+    "suggested": "NO_MATCH",
+    "confidence": 0.4917,
+    "reason": "best candidate score 0.51 below no-match bar",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10498",
+        "mfr_pn": "HB-1210-24-G8",
+        "description": "HEX BOLT 3/4-10 X 1-1/2 GRADE 8 STEEL",
+        "score": 0.5083,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10408",
+        "mfr_pn": "HB-1210-16-G8",
+        "description": "HEX BOLT 3/4-10 X 1 GRADE 8 STEEL",
+        "score": 0.0312,
+        "via": [
+          "attr_filter"
+        ]
+      },
+      {
+        "sku": "SKU-10293",
+        "mfr_pn": "HB-1210-20-S6",
+        "description": "HEX BOLT 3/4-10 X 1-1/4 SS316",
+        "score": 0.029,
+        "via": [
+          "attr_filter"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_018",
+    "customer": "HOL",
+    "line": 9,
+    "qty": 24,
+    "uom": "EA",
+    "source_snippet": "2        24         EA        HOL-76243                           SHCS 3/8-16 x .75in",
+    "extracted_text": "HOL-76243 SHCS 3/8-16 x .75in",
+    "suggested": "SKU-10250",
+    "confidence": 0.4422,
+    "reason": "via attr_filter+bm25; attrs agree: type,size,thread,length; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10250",
+        "mfr_pn": "SC-0616-12-G8",
+        "description": "SOCKET HD CAP SCREW 3/8-16 X 3/4 GRADE 8 STEEL",
+        "score": 0.798,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10242",
+        "mfr_pn": "SHC.375-16X0.75-ZN",
+        "description": "SOCKET HD CAP SCREW 3/8-16 X 3/4 STEEL ZINC PLATED",
+        "score": 0.7957,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10103",
+        "mfr_pn": "SC-0616-24-ZP",
+        "description": "SOCKET HD CAP SCREW 3/8-16 X 1-1/2 STEEL ZINC PLATED",
+        "score": 0.3204,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_018",
+    "customer": "HOL",
+    "line": 11,
+    "qty": 25,
+    "uom": "EA",
+    "source_snippet": "4        25         EA                                            ACM HB-1409-48-S6 hex bolt 7/8 x 3 SS316",
+    "extracted_text": "ACM HB-1409-48-S6 hex bolt 7/8 x 3 SS316",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_018",
+    "customer": "HOL",
+    "line": 14,
+    "qty": 500,
+    "uom": "EA",
+    "source_snippet": "Last month we bought 500 pcs from another vendor at a better price.",
+    "extracted_text": "Last month we bought from another vendor at a better price",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_108",
+    "customer": "HOL",
+    "line": 17,
+    "qty": 40,
+    "uom": "EA",
+    "source_snippet": "Our previous order of 40 each arrived damaged, please pack better.",
+    "extracted_text": "Our previous order of arrived damaged, please pack better",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_108",
+    "customer": "HOL",
+    "line": 18,
+    "qty": 500,
+    "uom": "EA",
+    "source_snippet": "Last month we bought 500 pcs from another vendor at a better price.",
+    "extracted_text": "Last month we bought from another vendor at a better price",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_112",
+    "customer": "NWS",
+    "line": 11,
+    "qty": 500,
+    "uom": "EA",
+    "source_snippet": "* qty 500  NWS-77391 - 1-1/2 gate valve FNPT",
+    "extracted_text": "NWS-77391 - 1-1/2 gate valve FNPT",
+    "suggested": "SKU-10345",
+    "confidence": 0.4107,
+    "reason": "via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10345",
+        "mfr_pn": "PV-GV-150-CS-NPT",
+        "description": "GATE VALVE 1-1/2 NPT CARBON STEEL",
+        "score": 0.7429,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10280",
+        "mfr_pn": "PV-GV-150-BR-NPT",
+        "description": "GATE VALVE 1-1/2 NPT BRASS",
+        "score": 0.7413,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10160",
+        "mfr_pn": "DFS-GV24-S6-NPT",
+        "description": "GATE VALVE 1-1/2 NPT SS316",
+        "score": 0.7399,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_112",
+    "customer": "NWS",
+    "line": 15,
+    "qty": 25,
+    "uom": "EA",
+    "source_snippet": "7. 4\" carbon steel ball valve NPT, Qty: 25",
+    "extracted_text": "4\" carbon steel ball valve NPT",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_023",
+    "customer": "NWS",
+    "line": 11,
+    "qty": 25,
+    "uom": "EA",
+    "source_snippet": "Also looking for 25 each: 7/8-9 x 4-1/2 hex bolt grade 8.",
+    "extracted_text": "7/8-9 x 4-1/2 hex bolt grade 8",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_010",
+    "customer": "PRT",
+    "line": 10,
+    "qty": 40,
+    "uom": "EA",
+    "source_snippet": "Please also quote 40 pcs hb-042B-16-s6.",
+    "extracted_text": "hb-042B-16-s6",
+    "suggested": "SKU-10480",
+    "confidence": 0.4997,
+    "reason": "via fuzzy_pn; margin 0.08",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10480",
+        "mfr_pn": "HB-0428-16-S6",
+        "description": "HEX BOLT 1/4-28 X 1 SS316",
+        "score": 0.72,
+        "via": [
+          "fuzzy_pn"
+        ]
+      },
+      {
+        "sku": "SKU-10333",
+        "mfr_pn": "HB-0820-16-S6",
+        "description": "HEX BOLT 1/2-20 X 1 SS316",
+        "score": 0.64,
+        "via": [
+          "fuzzy_pn"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_010",
+    "customer": "PRT",
+    "line": 12,
+    "qty": 25,
+    "uom": "EA",
+    "source_snippet": "We need 25 EA of HB/042B/16/S6.",
+    "extracted_text": "HB/042B/16/S6",
+    "suggested": "SKU-10480",
+    "confidence": 0.4997,
+    "reason": "via fuzzy_pn; margin 0.08",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10480",
+        "mfr_pn": "HB-0428-16-S6",
+        "description": "HEX BOLT 1/4-28 X 1 SS316",
+        "score": 0.72,
+        "via": [
+          "fuzzy_pn"
+        ]
+      },
+      {
+        "sku": "SKU-10333",
+        "mfr_pn": "HB-0820-16-S6",
+        "description": "HEX BOLT 1/2-20 X 1 SS316",
+        "score": 0.64,
+        "via": [
+          "fuzzy_pn"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_055",
+    "customer": "TRV",
+    "line": 9,
+    "qty": 150,
+    "uom": "EA",
+    "source_snippet": "2) Delta 1 in hex nip NPT, 150 pcs",
+    "extracted_text": "Delta 1 in hex nip NPT",
+    "suggested": "SKU-10417",
+    "confidence": 0.4303,
+    "reason": "via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10417",
+        "mfr_pn": "DFS-NIP-16-CS",
+        "description": "HEX NIPPLE 1 NPT CARBON STEEL",
+        "score": 0.7781,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10098",
+        "mfr_pn": "DFS-NIP-16-S6",
+        "description": "HEX NIPPLE 1 NPT SS316",
+        "score": 0.7764,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10217",
+        "mfr_pn": "DFS-NIP-16-BR",
+        "description": "HEX NIPPLE 1 NPT BRASS",
+        "score": 0.7764,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_055",
+    "customer": "TRV",
+    "line": 11,
+    "qty": 100,
+    "uom": "EA",
+    "source_snippet": "* our P/N TRV-69315, gate vlv 1 1/2in NPT, 100 EA",
+    "extracted_text": "our P/N TRV-69315, gate vlv 1 1/2in NPT",
+    "suggested": "SKU-10345",
+    "confidence": 0.4117,
+    "reason": "via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10345",
+        "mfr_pn": "PV-GV-150-CS-NPT",
+        "description": "GATE VALVE 1-1/2 NPT CARBON STEEL",
+        "score": 0.7448,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10280",
+        "mfr_pn": "PV-GV-150-BR-NPT",
+        "description": "GATE VALVE 1-1/2 NPT BRASS",
+        "score": 0.7433,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10160",
+        "mfr_pn": "DFS-GV24-S6-NPT",
+        "description": "GATE VALVE 1-1/2 NPT SS316",
+        "score": 0.7404,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_094",
+    "customer": "ALP",
+    "line": 12,
+    "qty": 6,
+    "uom": "EA",
+    "source_snippet": "5       6          EA                                           2-1/2\" brass ball valve NPT",
+    "extracted_text": "2-1/2\" brass ball valve NPT",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_025",
+    "customer": "ALP",
+    "line": 14,
+    "qty": 500,
+    "uom": "EA",
+    "source_snippet": "Last month we bought 500 pcs from another vendor at a better price.",
+    "extracted_text": "Last month we bought from another vendor at a better price",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_019",
+    "customer": "ALP",
+    "line": 10,
+    "qty": 500,
+    "uom": "EA",
+    "source_snippet": "Last month we bought 500 pcs from another vendor at a better price.",
+    "extracted_text": "Last month we bought from another vendor at a better price",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_013",
+    "customer": "KIN",
+    "line": 11,
+    "qty": 25,
+    "uom": "EA",
+    "source_snippet": "- KIN-79698 2-pc ball valve, 1-1/4 S/W, (25 pcs)",
+    "extracted_text": "KIN-79698 2-pc ball valve, 1-1/4 S/W",
+    "suggested": "SKU-10107",
+    "confidence": 0.4083,
+    "reason": "via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10107",
+        "mfr_pn": "DFS-BV20-CS-SW",
+        "description": "BALL VALVE 1-1/4 SOCKET WELD CARBON STEEL",
+        "score": 0.7423,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10466",
+        "mfr_pn": "PV-BV-125-S6-SW",
+        "description": "BALL VALVE 1-1/4 SOCKET WELD SS316",
+        "score": 0.7423,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10338",
+        "mfr_pn": "DFS-BV20-BR-SW",
+        "description": "BALL VALVE 1-1/4 SOCKET WELD BRASS",
+        "score": 0.7408,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_013",
+    "customer": "KIN",
+    "line": 16,
+    "qty": 12,
+    "uom": "EA",
+    "source_snippet": "- 12 pcs  KIN-74029 0.25in-20 x 1\" bolt hex",
+    "extracted_text": "KIN-74029 0.25in-20 x 1\" bolt hex",
+    "suggested": "SKU-10357",
+    "confidence": 0.4339,
+    "reason": "via attr_filter+bm25; attrs agree: type,size,thread,length; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10357",
+        "mfr_pn": "HB-0420-16-G8",
+        "description": "HEX BOLT 1/4-20 X 1 GRADE 8 STEEL",
+        "score": 0.7876,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10090",
+        "mfr_pn": "HB-0420-16-ZP",
+        "description": "HEX BOLT 1/4-20 X 1 STEEL ZINC PLATED",
+        "score": 0.7871,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10354",
+        "mfr_pn": "HB-0420-08-G8",
+        "description": "HEX BOLT 1/4-20 X 1/2 GRADE 8 STEEL",
+        "score": 0.315,
+        "via": [
+          "attr_filter"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_102",
+    "customer": "NWS",
+    "line": 10,
+    "qty": 1000,
+    "uom": "EA",
+    "source_snippet": "Please also quote 1000 pcs NWS-28841 1/4in-20 x 1 HHCS.",
+    "extracted_text": "NWS-28841 1/4in-20 x 1 HHCS",
+    "suggested": "SKU-10357",
+    "confidence": 0.4339,
+    "reason": "via attr_filter+bm25; attrs agree: type,size,thread,length; margin 0.00",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10357",
+        "mfr_pn": "HB-0420-16-G8",
+        "description": "HEX BOLT 1/4-20 X 1 GRADE 8 STEEL",
+        "score": 0.7876,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10090",
+        "mfr_pn": "HB-0420-16-ZP",
+        "description": "HEX BOLT 1/4-20 X 1 STEEL ZINC PLATED",
+        "score": 0.7871,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10354",
+        "mfr_pn": "HB-0420-08-G8",
+        "description": "HEX BOLT 1/4-20 X 1/2 GRADE 8 STEEL",
+        "score": 0.315,
+        "via": [
+          "attr_filter"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_083",
+    "customer": "HOL",
+    "line": 7,
+    "qty": 40,
+    "uom": "EA",
+    "source_snippet": "Our previous order of 40 each arrived damaged, please pack better.",
+    "extracted_text": "Our previous order of arrived damaged, please pack better",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_083",
+    "customer": "HOL",
+    "line": 11,
+    "qty": 40,
+    "uom": "EA",
+    "source_snippet": "Our previous order of 40 each arrived damaged, please pack better.",
+    "extracted_text": "Our previous order of arrived damaged, please pack better",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_083",
+    "customer": "HOL",
+    "line": 12,
+    "qty": 40,
+    "uom": "EA",
+    "source_snippet": "Please also quote 40 EA socket cap screw, grade 8, 3/4\"-10 x 1-1/2in.",
+    "extracted_text": "socket cap screw, grade 8, 3/4\"-10 x 1-1/2in",
+    "suggested": "NO_MATCH",
+    "confidence": 0.4909,
+    "reason": "best candidate score 0.51 below no-match bar",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10174",
+        "mfr_pn": "SHC.750-10X1.25-G8",
+        "description": "SOCKET HD CAP SCREW 3/4-10 X 1-1/4 GRADE 8 STEEL",
+        "score": 0.5091,
+        "via": [
+          "attr_filter"
+        ]
+      },
+      {
+        "sku": "SKU-10442",
+        "mfr_pn": "SHC.750-10X1.50-ZN",
+        "description": "SOCKET HD CAP SCREW 3/4-10 X 1-1/2 STEEL ZINC PLATED",
+        "score": 0.5068,
+        "via": [
+          "attr_filter"
+        ]
+      },
+      {
+        "sku": "SKU-10464",
+        "mfr_pn": "SHC.750-10X2.00-G8",
+        "description": "SOCKET HD CAP SCREW 3/4-10 X 2 GRADE 8 STEEL",
+        "score": 0.5067,
+        "via": [
+          "attr_filter"
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "rfq_083",
+    "customer": "HOL",
+    "line": 13,
+    "qty": 24,
+    "uom": "EA",
+    "source_snippet": "Please also quote 24 pcs 3\" carbon steel ball valve NPT.",
+    "extracted_text": "3\" carbon steel ball valve NPT",
+    "suggested": "NO_MATCH",
+    "confidence": 1.0,
+    "reason": "no candidate passed validation",
+    "llm_note": "",
+    "candidates": []
+  },
+  {
+    "doc_id": "rfq_083",
+    "customer": "HOL",
+    "line": 14,
+    "qty": 6,
+    "uom": "EA",
+    "source_snippet": "We need 6 pieces of hex nut .3125in-10 S/S 304.",
+    "extracted_text": "hex nut .3125in-10 S/S 304",
+    "suggested": "NO_MATCH",
+    "confidence": 0.6121,
+    "reason": "best candidate score 0.39 below no-match bar",
+    "llm_note": "",
+    "candidates": [
+      {
+        "sku": "SKU-10346",
+        "mfr_pn": "HN-0518-S4",
+        "description": "HEX NUT 5/16-18 SS304",
+        "score": 0.3879,
+        "via": [
+          "attr_filter",
+          "bm25"
+        ]
+      },
+      {
+        "sku": "SKU-10207",
+        "mfr_pn": "HXN.312-18-316",
+        "description": "HEX NUT 5/16-18 SS316",
+        "score": 0.0266,
+        "via": [
+          "attr_filter"
+        ]
+      },
+      {
+        "sku": "SKU-10165",
+        "mfr_pn": "HXN.312-18-G8",
+        "description": "HEX NUT 5/16-18 GRADE 8 STEEL",
+        "score": 0.0242,
+        "via": [
+          "attr_filter"
+        ]
+      }
+    ]
+  }
+]

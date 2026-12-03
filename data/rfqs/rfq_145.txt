@@ -1,0 +1,23 @@
+From: Tom Ortiz <tom.ortiz@goldlinemech.com>
+To: quotes@example-distributor.com
+Subject: RFQ GLD-2744 - Goldline Mechanical
+
+Hi team,
+Can you quote the items below?
+
+Line	Qty	UOM	Part #	Description
+1	25	EA	KST KNP-038-C	hex nip .375" NPT carbon steel
+2	4	EA	GLD-41785	coupling, 1/2in FNPT
+3	25	EA	KE9-200-S	
+4	4	EA		socket cap screw,, 1/4" x .75 UNF
+5	20	EA	GLD-12573	3/8 X 2 UNC ALLEN CAP SCREW 316 SS
+6	50	EA	KTE/038/C	straight tee 3/8" black iron
+7	25	EA	HB/1011/24/ZP	bolt hex, zinc, 5/8 x 1-1/2 UNC
+8	40	EA	DFSCPL-06-CS	full coupling 3/8 C/S
+9	1000	EA	DFS-CV12-S6-NPT	3/4 in 316SS chekc valve NPT
+
+Reference our PO 45512 from last quarter for pricing.
+
+Thanks,
+Tom Ortiz
+Goldline Mechanical

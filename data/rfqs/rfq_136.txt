@@ -1,0 +1,18 @@
+From: Mei Nair <mei.nair@goldlinemech.com>
+To: quotes@example-distributor.com
+Subject: RFQ GLD-2735 - Goldline Mechanical
+
+Good morning,
+Can you quote the items below?
+
+Line | Qty | UOM | Part # | Description
+1 | 12 | EA | DFS-EL45-20-S6 | 45 ELL 1-1/4 in NPT 316 stainless
+2 | 50 | EA | DFS CV20 CS SW | check valve 1 1/4" socket weld C/S
+3 | 75 | EA | DFSCV04-BR-SW | 
+4 | 5 | EA |  | socket head cap screw 5/16 x 3/4" UNF ZP
+
+Quote valid for 30 days please.
+
+Thanks,
+Mei Nair
+Goldline Mechanical

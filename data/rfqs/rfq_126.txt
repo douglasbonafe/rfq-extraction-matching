@@ -1,0 +1,24 @@
+From: Elena Ortiz <elena.ortiz@hollisterfab.com>
+To: quotes@example-distributor.com
+Subject: RFQ HOL-2725 - Hollister Fabrication
+
+Hello,
+Requesting pricing and availability on:
+Last month we bought 500 pcs from another vendor at a better price.
+
+Line	Qty	UOM	Part #	Description
+1	100	EA	KNP025C	
+2	75	EA	DFS/BV24/S6/SW	
+3	200	EA	HOL-89861	cap 1
+4	20	EA		Acme washer flat 0.25in 18-8 stainless
+5	1000	EA	hb-0518-24-s4	BOLT HEX 5/16 X 1.50" UNC S/S 304
+6	10	EA		Acme 0.5-20 x 1 1/2 hex bolt 316 SS
+7	2	EA	HOL-12292	2" straight tee
+8	25	EA		HHCS 3/8"-18 x 1 316 SS
+9	2	EA		2" black iron full port ball valve socket weld, Pyramid Valve Co
+
+Please include lead time and freight to our dock.
+
+Thanks,
+Elena Ortiz
+Hollister Fabrication

@@ -1,0 +1,17 @@
+From: Sara Patel <sara.patel@cedarridgepwr.com>
+To: quotes@example-distributor.com
+Subject: RFQ CED-2635 - Cedar Ridge Power
+
+Good morning,
+Requesting pricing and availability on:
+
+Line | Qty | UOM | Part # | Description
+1 | 4 | EA |  | hex cap screw 3/4in-28 x 2" SS304
+2 | 4 | EA | KE4-1O0-B | 
+3 | 20 | EA |  | 1/4"-20 x 2-1/2 SHCS S/S 316, Acme Fastening
+
+Need by 12/18 if possible.
+
+Thanks,
+Sara Patel
+Cedar Ridge Power

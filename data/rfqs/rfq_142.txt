@@ -1,0 +1,23 @@
+From: Owen Chen <owen.chen@alpinefoodeq.com>
+To: quotes@example-distributor.com
+Subject: RFQ ALP-2741 - Alpine Food Equipment
+
+Hi team,
+Please quote the following:
+
+Line | Qty | UOM | Part # | Description
+1 | 10 | EA | shc.250-20x1.25-zn | 
+2 | 2 | EA |  | blakc iron cplg, 1/2 in
+3 | 5 | EA | KCP-050-C | CS cplg, 1/2" FNPT
+4 | 2 | EA | PV-BV-025-BR-SW | BRS 2-pc ball valve, 1/4in S/W
+5 | 250 | EA | pv-cv-050-s6-sw | 
+6 | 50 | EA | KE9 125 S | 90 degree elbow 1 1/4" 316SS
+7 | 200 | EA | KE9/050/C | 90 ELL 1/2 threaded CS
+8 | 250 | EA | HB061624S4 | hex bolt, S/S 304, 3/8in x 1 1/2 UNC
+9 | 75 | EA | HB/0616/12/S4 | 3/8"-16 X 3/4 HEX BOLT 18-8 STAINLESS
+
+Delivery required within 2 weeks of PO.
+
+Thanks,
+Owen Chen
+Alpine Food Equipment

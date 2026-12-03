@@ -1,0 +1,17 @@
+From: Mark Morris <mark.morris@goldlinemech.com>
+To: quotes@example-distributor.com
+Subject: RFQ GLD-2692 - Goldline Mechanical
+
+Hi team,
+Please quote the following:
+
+Line | Qty | UOM | Part # | Description
+1 | 150 | EA |  | close hex nipple, 1 1/2 NPT
+2 | 100 | EA | DFS-CV20-CS-SW | CS swing check, 1-1/4 SW
+3 | 12 | EA | GLD-41785 | cplg 1/2 in NPT
+
+We run 3 shifts so partial shipments are fine.
+
+Thanks,
+Mark Morris
+Goldline Mechanical

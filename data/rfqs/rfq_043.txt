@@ -1,0 +1,24 @@
+From: Luis Patel <luis.patel@trevinopv.com>
+To: quotes@example-distributor.com
+Subject: RFQ TRV-2642 - Trevino Pump & Valve
+
+Good morning,
+Can you quote the items below?
+Terms: Net 30. Ship to: 4100 Harbor Blvd, Suite 200.
+
+Line | Qty | UOM | Part # | Description
+1 | 24 | EA | TRV-43757 | 45 ELL 1-1/4 316 stianless
+2 | 6 | EA | TRV-87766 | 3/8IN-24 X 3/4IN HEX BOLT GR. 8
+3 | 250 | EA |  | allen cap screw 1/4in-28 x 1-1/2 316 stainless
+4 | 100 | EA | PV-BV-025-BR-SW | .25" BRS full port ball valve S/W
+5 | 75 | EA | TRV-70453 | 1/2" TEE FNPT
+6 | 250 | EA |  | 1-1/4 in brass check valve SW
+7 | 20 | EA | SHC.750-10X1.00-ZN | SHCS, zinc plated steel, 0.75in-10 x 1.00in
+8 | 100 | EA |  | 3/8-16 X 2-1/2IN HEX BOLT 316SS
+9 | 75 | EA | ACM SC-0518-48-S6 | SHCS, SS316, 0.31"-18 x 3
+
+Terms: Net 30. Ship to: 4100 Harbor Blvd, Suite 200.
+
+Thanks,
+Luis Patel
+Trevino Pump & Valve

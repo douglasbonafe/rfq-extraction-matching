@@ -1,0 +1,182 @@
+[
+  {
+    "customer": "BRW",
+    "pn": "BRW32335",
+    "sku": "SKU-10271"
+  },
+  {
+    "customer": "BRW",
+    "pn": "BRW34125",
+    "sku": "SKU-10207"
+  },
+  {
+    "customer": "BRW",
+    "pn": "BRW41164",
+    "sku": "SKU-10070"
+  },
+  {
+    "customer": "BRW",
+    "pn": "BRW88747",
+    "sku": "SKU-10380"
+  },
+  {
+    "customer": "BRW",
+    "pn": "BRW92235",
+    "sku": "SKU-10308"
+  },
+  {
+    "customer": "CED",
+    "pn": "HXB37S24X150304",
+    "sku": "SKU-10398"
+  },
+  {
+    "customer": "GLD",
+    "pn": "GLD41785",
+    "sku": "SKU-10412"
+  },
+  {
+    "customer": "GLD",
+    "pn": "GLD64006",
+    "sku": "SKU-10239"
+  },
+  {
+    "customer": "GLD",
+    "pn": "GLD79752",
+    "sku": "SKU-10148"
+  },
+  {
+    "customer": "GLD",
+    "pn": "GLD87028",
+    "sku": "SKU-10331"
+  },
+  {
+    "customer": "HOL",
+    "pn": "HOL11535",
+    "sku": "SKU-10046"
+  },
+  {
+    "customer": "HOL",
+    "pn": "HOL27198",
+    "sku": "SKU-10144"
+  },
+  {
+    "customer": "HOL",
+    "pn": "HOL47460",
+    "sku": "SKU-10365"
+  },
+  {
+    "customer": "HOL",
+    "pn": "HOL50301",
+    "sku": "SKU-10233"
+  },
+  {
+    "customer": "HOL",
+    "pn": "HOL68445",
+    "sku": "SKU-10296"
+  },
+  {
+    "customer": "HOL",
+    "pn": "HOL76243",
+    "sku": "SKU-10250"
+  },
+  {
+    "customer": "HOL",
+    "pn": "HOL95255",
+    "sku": "SKU-10105"
+  },
+  {
+    "customer": "HOL",
+    "pn": "HOL96663",
+    "sku": "SKU-10379"
+  },
+  {
+    "customer": "HOL",
+    "pn": "HOL99520",
+    "sku": "SKU-10115"
+  },
+  {
+    "customer": "HOL",
+    "pn": "HXB37516X3003I6",
+    "sku": "SKU-10397"
+  },
+  {
+    "customer": "KIN",
+    "pn": "KIN67512",
+    "sku": "SKU-10410"
+  },
+  {
+    "customer": "KIN",
+    "pn": "KIN79698",
+    "sku": "SKU-10107"
+  },
+  {
+    "customer": "KIN",
+    "pn": "KIN95207",
+    "sku": "SKU-10007"
+  },
+  {
+    "customer": "NWS",
+    "pn": "NWS18655",
+    "sku": "SKU-10321"
+  },
+  {
+    "customer": "NWS",
+    "pn": "NWS28841",
+    "sku": "SKU-10090"
+  },
+  {
+    "customer": "NWS",
+    "pn": "NWS29450",
+    "sku": "SKU-10187"
+  },
+  {
+    "customer": "NWS",
+    "pn": "NWS33962",
+    "sku": "SKU-10447"
+  },
+  {
+    "customer": "NWS",
+    "pn": "NWS41115",
+    "sku": "SKU-10128"
+  },
+  {
+    "customer": "NWS",
+    "pn": "NWS50889",
+    "sku": "SKU-10033"
+  },
+  {
+    "customer": "NWS",
+    "pn": "NWS70201",
+    "sku": "SKU-10177"
+  },
+  {
+    "customer": "NWS",
+    "pn": "NWS77418",
+    "sku": "SKU-10479"
+  },
+  {
+    "customer": "NWS",
+    "pn": "NWS99475",
+    "sku": "SKU-10038"
+  },
+  {
+    "customer": "TRV",
+    "pn": "TRV24418",
+    "sku": "SKU-10317"
+  },
+  {
+    "customer": "TRV",
+    "pn": "TRV57728",
+    "sku": "SKU-10197"
+  },
+  {
+    "customer": "TRV",
+    "pn": "TRV67411",
+    "sku": "SKU-10262"
+  },
+  {
+    "customer": "TRV",
+    "pn": "TRV70453",
+    "sku": "SKU-10459"
+  }
+]

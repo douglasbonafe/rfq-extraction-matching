@@ -1,0 +1,21 @@
+From: Tom Brooks <tom.brooks@brightwaterps.com>
+To: quotes@example-distributor.com
+Subject: RFQ BRW-2745 - Brightwater Process Systems
+
+Hello,
+Requesting pricing and availability on:
+
+Line | Qty | UOM | Part # | Description
+1 | 200 | EA | HB-0820-24-G8 | HEX HEAD BOLT,, 1/2 X 1.5 UNF
+2 | 250 | EA |  | 7/8-9 x 4-1/2 hex bolt 316 SS
+3 | 12 | EA |  | Delta 1" C/S end cap FNPT
+4 | 10 | EA | BRW-32335 | BV 0.75 threaded
+5 | 20 | EA |  | 1/2" titanium 90 elbow NPT
+6 | 4 | EA | BRW-92235 | swing check 0.25 in SW
+7 | 4 | EA |  | Delta 0.75in brass ball valve NPT
+
+We run 3 shifts so partial shipments are fine.
+
+Thanks,
+Tom Brooks
+Brightwater Process Systems

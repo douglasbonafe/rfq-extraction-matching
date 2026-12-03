@@ -1,0 +1,111 @@
+doc_id,customer,line,qty,uom,source_snippet,suggested,confidence,reason,cand1,cand2,cand3
+rfq_093,GLD,9,150,EA,"1 | 150 | EA |  | close hex nipple, 1 1/2 NPT",SKU-10058,0.4089,"via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",SKU-10058 KNP-150-S (0.74),SKU-10102 KNP-150-B (0.74),SKU-10144 DFS-NIP-24-CS (0.74)
+rfq_093,GLD,11,12,EA,3 | 12 | EA | GLD-41785 | cplg 1/2 in NPT,SKU-10287,0.4119,"via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",SKU-10287 KCP-050-C (0.74),SKU-10412 KCP-050-S (0.74),SKU-10116 DFS-CPL-08-BR (0.74)
+rfq_084,BRW,7,500,EA,Last month we bought 500 pcs from another vendor at a better price.,NO_MATCH,1.0,no candidate passed validation,,,
+rfq_084,BRW,13,40,EA,"C/S CHK valve, 1-1/2in NPT, 40 each",NO_MATCH,0.611,best candidate score 0.39 below no-match bar,SKU-10386 PV-CV-150-CS-SW (0.39),SKU-10317 PV-CV-150-S6-NPT (0.39),SKU-10082 DFS-CV24-BR-NPT (0.39)
+rfq_084,BRW,18,500,EA,Last month we bought 500 pcs from another vendor at a better price.,NO_MATCH,1.0,no candidate passed validation,,,
+rfq_120,ALP,9,500,EA,Last month we bought 500 pcs from another vendor at a better price.,NO_MATCH,1.0,no candidate passed validation,,,
+rfq_011,HOL,10,40,EA,"Our previous order of 40 each arrived damaged, please pack better.",NO_MATCH,1.0,no candidate passed validation,,,
+rfq_136,GLD,12,5,EA,"4 | 5 | EA |  | socket head cap screw 5/16 x 3/4"" UNF ZP",NO_MATCH,0.6794,best candidate score 0.32 below no-match bar,SKU-10126 SC-0518-24-ZP (0.32),SKU-10438 SC-0518-16-ZP (0.32),SKU-10257 SHC.312-18X1.25-ZN (0.32)
+rfq_141,HOL,7,40,EA,"Our previous order of 40 each arrived damaged, please pack better.",NO_MATCH,1.0,no candidate passed validation,,,
+rfq_141,HOL,14,40,EA,"Our previous order of 40 each arrived damaged, please pack better.",NO_MATCH,1.0,no candidate passed validation,,,
+rfq_149,MRC,8,250,EA,* 1/2 brass gate vlv S/W - qty 250,NO_MATCH,0.6114,best candidate score 0.39 below no-match bar,SKU-10450 DFS-GV08-BR-NPT (0.39),SKU-10258 PV-GV-050-CS-SW (0.39),SKU-10316 PV-GV-050-S6-SW (0.38)
+rfq_149,MRC,11,250,EA,"- HEX CAP SCREW,, 3/8IN-16 X 2 - 250 each",SKU-10380,0.433,"via attr_filter+bm25; attrs agree: type,size,thread,length; margin 0.00",SKU-10380 HXB.375-16X2.00-ZN (0.79),SKU-10158 HXB.375-16X2.00-304 (0.79),SKU-10159 HXB.375-16X2.00-316 (0.79)
+rfq_047,TRV,7,40,EA,"Our previous order of 40 each arrived damaged, please pack better.",NO_MATCH,1.0,no candidate passed validation,,,
+rfq_047,TRV,14,500,EA,Last month we bought 500 pcs from another vendor at a better price.,NO_MATCH,1.0,no candidate passed validation,,,
+rfq_060,BRW,8,50,EA,"Add 50 pcs of the our P/N BRW-60340, 90 deg ell 1.5in threaded.",SKU-10253,0.4079,"via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",SKU-10253 DFS-EL90-24-CS (0.74),SKU-10318 DFS-EL90-24-BR (0.74),
+rfq_060,BRW,10,75,EA,Also looking for 75 pcs: M10 x 1.5 x 40mm metric hex bolt class 8.8.,NO_MATCH,1.0,no candidate passed validation,,,
+rfq_041,NWS,10,24,EA,"2	24	EA	NWS-76019	HHCS,, 3/8in-16 x 1-1/4""",SKU-10320,0.4343,"via attr_filter+bm25; attrs agree: type,size,thread,length; margin 0.00",SKU-10320 HXB.375-16X1.25-G8 (0.79),SKU-10473 HXB.375-16X1.25-ZN (0.79),SKU-10270 HXB.375-16X1.25-316 (0.79)
+rfq_041,NWS,11,40,EA,3	40	EA	NWS-36881	close hex nipple 1-1/2in,NO_MATCH,0.4995,best candidate score 0.50 below no-match bar,SKU-10058 KNP-150-S (0.50),SKU-10102 KNP-150-B (0.50),SKU-10144 DFS-NIP-24-CS (0.50)
+rfq_041,NWS,14,150,EA,6	150	EA	NWS-18655	1/2-13 x 1 1/4 hex bolt,SKU-10396,0.4392,"via attr_filter+bm25; attrs agree: type,size,thread,length; margin 0.00",SKU-10396 HB-0813-20-S4 (0.79),SKU-10321 HXB.500-13X1.25-316 (0.79),SKU-10204 HB-0813-40-G8 (0.32)
+rfq_069,KIN,8,25,EA,"1        25        EA                                           3"" carbon steel ball valve NPT",NO_MATCH,1.0,no candidate passed validation,,,
+rfq_069,KIN,11,500,EA,"4        500       EA                                           BOLT HEX, ZINC PLATED, 0.50IN-13 X 2 1/2",NO_MATCH,0.4938,best candidate score 0.51 below no-match bar,SKU-10468 HB-0813-48-ZP (0.51),SKU-10434 HXB.500-13X2.00-ZN (0.50),SKU-10401 HXB.500-13X1.00-ZN (0.50)
+rfq_132,GLD,12,6,EA,4. (6 pcs)  GLD-18897 swing ceck 1 1/4in socket weld,SKU-10002,0.4087,"via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",SKU-10002 PV-CV-125-BR-SW (0.74),SKU-10041 DFS-CV20-CS-SW (0.74),SKU-10123 PV-CV-125-S6-SW (0.74)
+rfq_064,KIN,9,1000,EA,2       1000       EA        KIN-79698                         1-1/4 BV SW,SKU-10107,0.4083,"via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",SKU-10107 DFS-BV20-CS-SW (0.74),SKU-10466 PV-BV-125-S6-SW (0.74),SKU-10338 DFS-BV20-BR-SW (0.74)
+rfq_027,NWS,8,50,EA,1       50         EA                                          ACM HB-1409-48-S6 hex bolt 7/8 x 3 SS316,NO_MATCH,1.0,no candidate passed validation,,,
+rfq_027,NWS,11,25,EA,"4       25         EA                                          3"" brass ball valve NPT",NO_MATCH,1.0,no candidate passed validation,,,
+rfq_027,NWS,15,50,PR,8       50         PR                                          nitrile coated work gloves size M,NO_MATCH,1.0,no candidate passed validation,,,
+rfq_080,ALP,8,2,EA,1        2         EA         PVCV05056SW,SKU-10130,0.4953,via fuzzy_pn; margin 0.07,SKU-10130 PV-CV-050-S6-SW (0.73),SKU-10072 PV-BV-050-S6-SW (0.65),SKU-10131 PV-CV-075-S6-SW (0.65)
+rfq_080,ALP,13,50,EA,"6        50        EA                                            ALLEN CAP SCREW 1/4-28 X 2 1/2"" 304 STAINLESS",NO_MATCH,0.4885,best candidate score 0.51 below no-match bar,SKU-10426 SHC.250-28X3.00-304 (0.51),SKU-10241 SHC.250-28X2.50-ZN (0.51),SKU-10219 SC-0420-20-S4 (0.04)
+rfq_080,ALP,14,24,EA,"7        24        EA                                            2-1/2"" brass ball valve NPT",NO_MATCH,1.0,no candidate passed validation,,,
+rfq_008,CED,14,25,EA,* hex cap screw 5/8-11 x 0.50 GR8 - Qty: 25,NO_MATCH,0.4912,best candidate score 0.51 below no-match bar,SKU-10261 HB-1011-16-G8 (0.51),SKU-10176 HB-1011-24-G8 (0.51),SKU-10089 HB-1011-20-G8 (0.51)
+rfq_073,TRV,12,75,EA,"TRV-15233 1/4"" swing check S/W, qty 75",SKU-10308,0.4137,"via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",SKU-10308 PV-CV-025-CS-SW (0.74),SKU-10078 DFS-CV04-BR-SW (0.74),SKU-10260 DFS-CV04-S6-SW (0.74)
+rfq_073,TRV,16,4,EA,"- 3/4"" titanium 90 elbow NPT, 4 EA",NO_MATCH,0.6141,best candidate score 0.39 below no-match bar,SKU-10230 DFS-EL90-12-CS (0.39),SKU-10259 KE9-075-S (0.39),SKU-10425 DFS-EL90-12-BR (0.38)
+rfq_073,TRV,17,25,EA,ACM HB-1409-48-S6 hex bolt 7/8 x 3 SS316 - qty 25,NO_MATCH,1.0,no candidate passed validation,,,
+rfq_009,KIN,9,10,EA,"- our P/N KIN-26787, flat washer 0.75"" - Qty: 10",SKU-10291,0.3676,"via attr_filter+bm25; attrs agree: type,size; margin 0.00",SKU-10291 FLW.750-G8 (0.67),SKU-10282 FLW.750-316 (0.67),SKU-10453 FW-12-S4 (0.66)
+rfq_009,KIN,11,50,EA,"- 1/2"" PVC sch 80 tee socket, 50 each",NO_MATCH,0.8571,best candidate score 0.14 below no-match bar,SKU-10023 DFS-TEE-08-S6 (0.14),SKU-10168 DFS-TEE-08-CS (0.14),SKU-10459 KTE-050-B (0.14)
+rfq_009,KIN,12,5,EA,M10 x 1.5 x 50mm metric hex bolt class 8.8 - (5 pcs),NO_MATCH,1.0,no candidate passed validation,,,
+rfq_071,CED,11,150,EA,"4) hex nut 5/8in-28 zinc plated steel, qty 150",NO_MATCH,0.9754,best candidate score 0.02 below no-match bar,SKU-10225 HXN.625-11-304 (0.02),SKU-10088 HN-1011-S6 (0.02),SKU-10439 HN-1011-G8 (0.02)
+rfq_071,CED,15,500,EA,Last month we bought 500 pcs from another vendor at a better price.,NO_MATCH,1.0,no candidate passed validation,,,
+rfq_147,PRT,9,2,EA,"2        2         EA                                            1"" PVC sch 80 tee socket",NO_MATCH,0.8573,best candidate score 0.14 below no-match bar,SKU-10012 KTE-100-C (0.14),SKU-10275 DFS-TEE-16-S6 (0.14),SKU-10032 KTE-100-B (0.14)
+rfq_048,ALP,11,40,RL,* 40 rolls  PTFE thread seal tape 3/4in x 520in,NO_MATCH,1.0,no candidate passed validation,,,
+rfq_048,ALP,12,24,EA,"- elbow 45 0.25 in, Kestrel Supply - Qty: 24",NO_MATCH,0.4507,best candidate score 0.55 below no-match bar,SKU-10042 KE4-025-C (0.55),SKU-10247 KE4-025-B (0.55),SKU-10484 DFS-EL45-04-S6 (0.35)
+rfq_144,NWS,9,5,EA,1 | 5 | EA | NWS-16923 | 3/4-10 finished hex nut,SKU-10114,0.4091,"via attr_filter+bm25; attrs agree: type,size,thread; margin 0.00",SKU-10114 HN-1210-S4 (0.74),SKU-10279 HXN.750-10-G8 (0.74),SKU-10087 HXN.750-10-ZN (0.74)
+rfq_082,TRV,11,200,EA,"Also looking for 200 pcs: our P/N TRV-99358, flat washer .3125.",SKU-10057,0.3693,"via attr_filter+bm25; attrs agree: type,size; margin 0.00",SKU-10057 FLW.312-ZN (0.67),SKU-10179 FW-05-G8 (0.66),SKU-10025 FW-05-S4 (0.66)
+rfq_126,HOL,7,500,EA,Last month we bought 500 pcs from another vendor at a better price.,NO_MATCH,1.0,no candidate passed validation,,,
+rfq_126,HOL,12,200,EA,3	200	EA	HOL-89861	cap 1,NO_MATCH,0.5107,best candidate score 0.49 below no-match bar,SKU-10371 KCA-100-B (0.49),SKU-10305 DFS-CAP-16-CS (0.49),SKU-10463 DFS-CAP-16-S6 (0.49)
+rfq_126,HOL,16,2,EA,"7	2	EA	HOL-12292	2"" straight tee",NO_MATCH,0.5107,best candidate score 0.49 below no-match bar,SKU-10478 KTE-200-B (0.49),SKU-10001 DFS-TEE-32-CS (0.49),SKU-10312 DFS-TEE-32-S6 (0.49)
+rfq_126,HOL,17,25,EA,"8	25	EA		HHCS 3/8""-18 x 1 316 SS",NO_MATCH,0.969,best candidate score 0.03 below no-match bar,SKU-10010 HB-0616-12-S4 (0.03),SKU-10270 HXB.375-16X1.25-316 (0.03),SKU-10159 HXB.375-16X2.00-316 (0.03)
+rfq_014,NWS,10,20,EA,"3        20        EA                                           hex cap screw, Gr. 8, 0.62""-18 x 1""",NO_MATCH,0.4933,best candidate score 0.51 below no-match bar,SKU-10261 HB-1011-16-G8 (0.51),SKU-10176 HB-1011-24-G8 (0.03),SKU-10089 HB-1011-20-G8 (0.03)
+rfq_088,PRT,8,20,EA,1        20        EA                                            3/4in-10 x 2 allne cap screw,SKU-10211,0.4362,"via attr_filter+bm25; attrs agree: type,size,thread,length; margin 0.00",SKU-10211 SC-1210-32-S6 (0.79),SKU-10464 SHC.750-10X2.00-G8 (0.79),SKU-10022 SC-1210-40-S6 (0.32)
+rfq_088,PRT,12,50,EA,"5        50        EA                                            3/4"" titanium 90 elbow NPT",NO_MATCH,0.6141,best candidate score 0.39 below no-match bar,SKU-10230 DFS-EL90-12-CS (0.39),SKU-10259 KE9-075-S (0.39),SKU-10425 DFS-EL90-12-BR (0.38)
+rfq_105,NWS,8,150,EA,"1        150       EA                                            3"" carbon steel ball valve NPT",NO_MATCH,1.0,no candidate passed validation,,,
+rfq_121,MRC,16,40,EA,"Our previous order of 40 each arrived damaged, please pack better.",NO_MATCH,1.0,no candidate passed validation,,,
+rfq_040,HOL,7,40,EA,"Our previous order of 40 each arrived damaged, please pack better.",NO_MATCH,1.0,no candidate passed validation,,,
+rfq_040,HOL,9,40,EA,Please also quote 40 each allen cap screw 5/8-13 x 3 ZP.,NO_MATCH,0.4858,best candidate score 0.51 below no-match bar,SKU-10169 SC-1011-48-ZP (0.51),SKU-10209 SC-1011-16-ZP (0.04),SKU-10289 SHC.625-11X2.50-ZN (0.04)
+rfq_040,HOL,11,25,EA,"Also looking for 25 EA: HOL-89861 end cap, 1in NPT.",SKU-10371,0.406,"via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",SKU-10371 KCA-100-B (0.74),SKU-10305 DFS-CAP-16-CS (0.73),SKU-10463 DFS-CAP-16-S6 (0.73)
+rfq_127,PRT,9,25,RL,2       25         RL                                          PTFE thread seal tape 3/4in x 520in,NO_MATCH,1.0,no candidate passed validation,,,
+rfq_146,BRW,10,250,EA,2 | 250 | EA |  | 7/8-9 x 4-1/2 hex bolt 316 SS,NO_MATCH,1.0,no candidate passed validation,,,
+rfq_146,BRW,12,10,EA,4 | 10 | EA | BRW-32335 | BV 0.75 threaded,SKU-10052,0.4107,"via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",SKU-10052 DFS-BV12-CS-NPT (0.74),SKU-10271 DFS-BV12-BR-NPT (0.74),SKU-10073 PV-BV-075-BR-SW (0.15)
+rfq_146,BRW,13,20,EA,"5 | 20 | EA |  | 1/2"" titanium 90 elbow NPT",NO_MATCH,0.6139,best candidate score 0.39 below no-match bar,SKU-10046 KE9-050-C (0.39),SKU-10458 KE9-050-B (0.38),SKU-10421 DFS-EL90-08-S6 (0.38)
+rfq_146,BRW,14,4,EA,6 | 4 | EA | BRW-92235 | swing check 0.25 in SW,SKU-10308,0.4137,"via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",SKU-10308 PV-CV-025-CS-SW (0.74),SKU-10078 DFS-CV04-BR-SW (0.74),SKU-10260 DFS-CV04-S6-SW (0.74)
+rfq_054,TRV,11,25,EA,"4) ALLEN CAP SCREW,, 0.75IN X 1 UNC, 25 pc",SKU-10234,0.4357,"via attr_filter+bm25; attrs agree: type,size,thread,length; margin 0.00",SKU-10234 SHC.750-10X1.00-ZN (0.79),SKU-10061 SHC.750-10X1.00-316 (0.79),SKU-10121 SC-1210-48-S6 (0.32)
+rfq_038,CED,17,40,EA,"Our previous order of 40 each arrived damaged, please pack better.",NO_MATCH,1.0,no candidate passed validation,,,
+rfq_135,GLD,11,40,EA,"Our previous order of 40 each arrived damaged, please pack better.",NO_MATCH,1.0,no candidate passed validation,,,
+rfq_135,GLD,12,1000,EA,"We need 1000 each of GLD-69992 end cap, 1/4in NPT.",SKU-10322,0.4101,"via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",SKU-10322 KCA-025-C (0.74),SKU-10483 KCA-025-B (0.74),SKU-10246 DFS-CAP-04-S6 (0.74)
+rfq_110,ALP,12,150,EA,5        150       EA                                            1/4-10 hex nut zinc,NO_MATCH,0.6098,best candidate score 0.39 below no-match bar,SKU-10236 HN-0420-ZP (0.39),SKU-10327 HN-0428-ZP (0.39),SKU-10365 HXN.250-20-G8 (0.03)
+rfq_072,BRW,8,100,EA,1       100        EA        BRW-10927                          hex nut 1/2-20,SKU-10203,0.4116,"via attr_filter+bm25; attrs agree: type,size,thread; margin 0.00",SKU-10203 HN-0820-G8 (0.74),SKU-10148 HXN.500-20-ZN (0.74),SKU-10251 HXN.500-20-316 (0.74)
+rfq_072,BRW,12,2,EA,5       2          EA                                           3/8-24 x .75 bolt hex zinc platd,NO_MATCH,0.4879,best candidate score 0.51 below no-match bar,SKU-10009 HB-0624-40-ZP (0.51),SKU-10446 HB-0624-24-ZP (0.51),SKU-10375 HB-0616-12-ZP (0.51)
+rfq_072,BRW,16,10,EA,9       10         EA                                           .5-20 x 1-1/2 hex bolt,SKU-10471,0.4382,"via attr_filter+bm25; attrs agree: type,size,thread,length; margin 0.00",SKU-10471 HB-0820-24-G8 (0.79),SKU-10374 HB-0820-24-S6 (0.79),SKU-10229 HXB.500-20X1.50-304 (0.79)
+rfq_006,ALP,8,10,EA,Please also quote 10 pcs ACM HB-1410-48-S6 hex bolt 7/8 x 3 SS316.,NO_MATCH,1.0,no candidate passed validation,,,
+rfq_006,ALP,9,25,EA,"Add 25 pieces of the 1"" PVC sch 80 tee socket.",NO_MATCH,0.8573,best candidate score 0.14 below no-match bar,SKU-10012 KTE-100-C (0.14),SKU-10275 DFS-TEE-16-S6 (0.14),SKU-10032 KTE-100-B (0.14)
+rfq_029,HOL,12,10,EA,5) HOL-26150 3/8in close hex nipple - 10 pc,NO_MATCH,0.4962,best candidate score 0.50 below no-match bar,SKU-10208 KNP-038-C (0.50),SKU-10145 DFS-NIP-06-BR (0.50),SKU-10278 DFS-NIP-06-S6 (0.50)
+rfq_029,HOL,16,40,EA,"Our previous order of 40 each arrived damaged, please pack better.",NO_MATCH,1.0,no candidate passed validation,,,
+rfq_007,NWS,11,4,EA,"4        4         EA                                            1/4"" x 1.25 UNF hex head bolt zinc plated",NO_MATCH,0.4908,best candidate score 0.51 below no-match bar,SKU-10026 HXB.250-28X0.50-ZN (0.51),SKU-10124 HB-0428-24-ZP (0.51),SKU-10085 HB-0428-12-ZP (0.51)
+rfq_051,CED,12,4,EA,"4	4	EA		HEX HEAD BOLT, 304 SS, 0.62""-11 X 1",NO_MATCH,0.4962,best candidate score 0.50 below no-match bar,SKU-10407 HXB.625-11X2.50-304 (0.50),SKU-10128 HXB.625-11X1.00-316 (0.50),SKU-10261 HB-1011-16-G8 (0.50)
+rfq_051,CED,14,150,EA,6	150	EA		M12 x 1.5 x 50mm metric hex bolt class 8.8,NO_MATCH,1.0,no candidate passed validation,,,
+rfq_075,NWS,11,25,EA,"* our P/N NWS-28650, HHCS 1/2-13 x 2.5"", 25 pcs",SKU-10196,0.4354,"via attr_filter+bm25; attrs agree: type,size,thread,length; margin 0.00",SKU-10196 HB-0813-40-S6 (0.79),SKU-10204 HB-0813-40-G8 (0.79),SKU-10330 HXB.500-13X1.50-G8 (0.32)
+rfq_075,NWS,13,50,EA,"- our P/N NWS-29450, SHCS .375 x 1 UNC - qty 50",SKU-10264,0.4379,"via attr_filter+bm25; attrs agree: type,size,thread,length; margin 0.00",SKU-10264 SHC.375-16X1.00-304 (0.79),SKU-10187 SC-0616-16-S6 (0.79),SKU-10254 SHC.375-24X1.00-ZN (0.32)
+rfq_074,PRT,9,200,EA,2        200       EA         DF5TEE08CS,SKU-10168,0.4997,via fuzzy_pn; margin 0.08,SKU-10168 DFS-TEE-08-CS (0.72),SKU-10023 DFS-TEE-08-S6 (0.64),SKU-10339 DFS-TEE-20-CS (0.64)
+rfq_131,HOL,9,25,EA,1) 25 pc  bolt hex 3/4-10 x 3,SKU-10319,0.4369,"via attr_filter+bm25; attrs agree: type,size,thread,length; margin 0.00",SKU-10319 HB-1210-48-ZP (0.79),SKU-10377 HB-1210-48-S4 (0.79),SKU-10408 HB-1210-16-G8 (0.32)
+rfq_131,HOL,10,24,EA,"2. 24 pcs  HOL-80091 BV 1 1/2"" S/W",SKU-10069,0.4131,"via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",SKU-10069 PV-BV-150-CS-SW (0.74),SKU-10184 DFS-BV24-BR-SW (0.74),SKU-10482 DFS-BV24-S6-SW (0.74)
+rfq_131,HOL,13,40,EA,"Our previous order of 40 each arrived damaged, please pack better.",NO_MATCH,1.0,no candidate passed validation,,,
+rfq_032,PRT,9,12,PR,Please also quote 12 pr nitrile coated work gloves size M.,NO_MATCH,1.0,no candidate passed validation,,,
+rfq_032,PRT,14,40,EA,"Our previous order of 40 each arrived damaged, please pack better.",NO_MATCH,1.0,no candidate passed validation,,,
+rfq_016,CED,16,40,EA,"Our previous order of 40 each arrived damaged, please pack better.",NO_MATCH,1.0,no candidate passed validation,,,
+rfq_024,KIN,12,500,EA,Please also quote 500 pcs KIN-59505 - 0.50 hex nipple FNPT.,SKU-10120,0.4115,"via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",SKU-10120 KNP-050-S (0.74),SKU-10216 DFS-NIP-08-BR (0.74),
+rfq_024,KIN,13,500,EA,Last month we bought 500 pcs from another vendor at a better price.,NO_MATCH,1.0,no candidate passed validation,,,
+rfq_062,TRV,12,40,EA,"3 | 40 | EA |  | 3/4""-13 x 1-1/2in bolt hex GR8",NO_MATCH,0.4917,best candidate score 0.51 below no-match bar,SKU-10498 HB-1210-24-G8 (0.51),SKU-10408 HB-1210-16-G8 (0.03),SKU-10293 HB-1210-20-S6 (0.03)
+rfq_018,HOL,9,24,EA,2        24         EA        HOL-76243                           SHCS 3/8-16 x .75in,SKU-10250,0.4422,"via attr_filter+bm25; attrs agree: type,size,thread,length; margin 0.00",SKU-10250 SC-0616-12-G8 (0.80),SKU-10242 SHC.375-16X0.75-ZN (0.80),SKU-10103 SC-0616-24-ZP (0.32)
+rfq_018,HOL,11,25,EA,4        25         EA                                            ACM HB-1409-48-S6 hex bolt 7/8 x 3 SS316,NO_MATCH,1.0,no candidate passed validation,,,
+rfq_018,HOL,14,500,EA,Last month we bought 500 pcs from another vendor at a better price.,NO_MATCH,1.0,no candidate passed validation,,,
+rfq_108,HOL,17,40,EA,"Our previous order of 40 each arrived damaged, please pack better.",NO_MATCH,1.0,no candidate passed validation,,,
+rfq_108,HOL,18,500,EA,Last month we bought 500 pcs from another vendor at a better price.,NO_MATCH,1.0,no candidate passed validation,,,
+rfq_112,NWS,11,500,EA,* qty 500  NWS-77391 - 1-1/2 gate valve FNPT,SKU-10345,0.4107,"via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",SKU-10345 PV-GV-150-CS-NPT (0.74),SKU-10280 PV-GV-150-BR-NPT (0.74),SKU-10160 DFS-GV24-S6-NPT (0.74)
+rfq_112,NWS,15,25,EA,"7. 4"" carbon steel ball valve NPT, Qty: 25",NO_MATCH,1.0,no candidate passed validation,,,
+rfq_023,NWS,11,25,EA,Also looking for 25 each: 7/8-9 x 4-1/2 hex bolt grade 8.,NO_MATCH,1.0,no candidate passed validation,,,
+rfq_010,PRT,10,40,EA,Please also quote 40 pcs hb-042B-16-s6.,SKU-10480,0.4997,via fuzzy_pn; margin 0.08,SKU-10480 HB-0428-16-S6 (0.72),SKU-10333 HB-0820-16-S6 (0.64),
+rfq_010,PRT,12,25,EA,We need 25 EA of HB/042B/16/S6.,SKU-10480,0.4997,via fuzzy_pn; margin 0.08,SKU-10480 HB-0428-16-S6 (0.72),SKU-10333 HB-0820-16-S6 (0.64),
+rfq_055,TRV,9,150,EA,"2) Delta 1 in hex nip NPT, 150 pcs",SKU-10417,0.4303,"via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",SKU-10417 DFS-NIP-16-CS (0.78),SKU-10098 DFS-NIP-16-S6 (0.78),SKU-10217 DFS-NIP-16-BR (0.78)
+rfq_055,TRV,11,100,EA,"* our P/N TRV-69315, gate vlv 1 1/2in NPT, 100 EA",SKU-10345,0.4117,"via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",SKU-10345 PV-GV-150-CS-NPT (0.74),SKU-10280 PV-GV-150-BR-NPT (0.74),SKU-10160 DFS-GV24-S6-NPT (0.74)
+rfq_094,ALP,12,6,EA,"5       6          EA                                           2-1/2"" brass ball valve NPT",NO_MATCH,1.0,no candidate passed validation,,,
+rfq_025,ALP,14,500,EA,Last month we bought 500 pcs from another vendor at a better price.,NO_MATCH,1.0,no candidate passed validation,,,
+rfq_019,ALP,10,500,EA,Last month we bought 500 pcs from another vendor at a better price.,NO_MATCH,1.0,no candidate passed validation,,,
+rfq_013,KIN,11,25,EA,"- KIN-79698 2-pc ball valve, 1-1/4 S/W, (25 pcs)",SKU-10107,0.4083,"via attr_filter+bm25; attrs agree: type,size,end; margin 0.00",SKU-10107 DFS-BV20-CS-SW (0.74),SKU-10466 PV-BV-125-S6-SW (0.74),SKU-10338 DFS-BV20-BR-SW (0.74)
+rfq_013,KIN,16,12,EA,"- 12 pcs  KIN-74029 0.25in-20 x 1"" bolt hex",SKU-10357,0.4339,"via attr_filter+bm25; attrs agree: type,size,thread,length; margin 0.00",SKU-10357 HB-0420-16-G8 (0.79),SKU-10090 HB-0420-16-ZP (0.79),SKU-10354 HB-0420-08-G8 (0.32)
+rfq_102,NWS,10,1000,EA,Please also quote 1000 pcs NWS-28841 1/4in-20 x 1 HHCS.,SKU-10357,0.4339,"via attr_filter+bm25; attrs agree: type,size,thread,length; margin 0.00",SKU-10357 HB-0420-16-G8 (0.79),SKU-10090 HB-0420-16-ZP (0.79),SKU-10354 HB-0420-08-G8 (0.32)
+rfq_083,HOL,7,40,EA,"Our previous order of 40 each arrived damaged, please pack better.",NO_MATCH,1.0,no candidate passed validation,,,
+rfq_083,HOL,11,40,EA,"Our previous order of 40 each arrived damaged, please pack better.",NO_MATCH,1.0,no candidate passed validation,,,
+rfq_083,HOL,12,40,EA,"Please also quote 40 EA socket cap screw, grade 8, 3/4""-10 x 1-1/2in.",NO_MATCH,0.4909,best candidate score 0.51 below no-match bar,SKU-10174 SHC.750-10X1.25-G8 (0.51),SKU-10442 SHC.750-10X1.50-ZN (0.51),SKU-10464 SHC.750-10X2.00-G8 (0.51)
+rfq_083,HOL,13,24,EA,"Please also quote 24 pcs 3"" carbon steel ball valve NPT.",NO_MATCH,1.0,no candidate passed validation,,,
+rfq_083,HOL,14,6,EA,We need 6 pieces of hex nut .3125in-10 S/S 304.,NO_MATCH,0.6121,best candidate score 0.39 below no-match bar,SKU-10346 HN-0518-S4 (0.39),SKU-10207 HXN.312-18-316 (0.03),SKU-10165 HXN.312-18-G8 (0.02)

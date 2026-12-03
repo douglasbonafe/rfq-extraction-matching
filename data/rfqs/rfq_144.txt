@@ -1,0 +1,17 @@
+From: Dana Ortiz <dana.ortiz@northwayship.com>
+To: quotes@example-distributor.com
+Subject: RFQ NWS-2743 - Northway Shipyards
+
+Hello,
+Requesting pricing and availability on:
+
+Line | Qty | UOM | Part # | Description
+1 | 5 | EA | NWS-16923 | 3/4-10 finished hex nut
+2 | 10 | EA | ACM FW-05-S6 | waser flat 5/16 SS316
+3 | 200 | EA | HB/1210/16/GB | 0.75in x 1 UNC hex bolt grade 8
+
+Terms: Net 30. Ship to: 4100 Harbor Blvd, Suite 200.
+
+Thanks,
+Dana Ortiz
+Northway Shipyards
